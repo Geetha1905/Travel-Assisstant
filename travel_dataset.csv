@@ -1,0 +1,1149 @@
+Trip ID,Destination,Start date,End date,Duration (days),Traveler name,Traveler age,Traveler gender,Traveler nationality,Accommodation type,Accommodation cost,Transportation type,Transportation cost
+1,"London, UK",2022-03-29,2022-04-22,7.0,Joseph Walker,35.0,Male,American,Hotel,1200,Flight,600
+2,"Phuket, Thailand",2022-10-09,2022-10-22,5.0,Brenda Schroeder,28.0,Female,Canadian,Resort,800,Flight,500
+3,"Bali, Indonesia",2022-04-07,2022-04-22,7.0,Steven Jimenez,45.0,Male,Korean,Villa,1000,Flight,700
+4,"New York, USA",2020-03-23,2020-04-20,14.0,Courtney Allen,29.0,Female,British,Hotel,2000,Flight,1000
+5,"Tokyo, Japan",2020-07-18,2020-07-20,7.0,Kari Martinez,26.0,Female,Vietnamese,Airbnb,700,Train,200
+6,"Paris, France",2020-05-03,2020-05-20,5.0,Robert Holmes,42.0,Male,American,Hotel,1500,Flight,800
+7,"Sydney, Australia",2021-02-17,2021-02-21,10.0,Kristy Parsons,33.0,Female,Australian,Hostel,500,Flight,1200
+8,"Rio de Janeiro, Brazil",2024-02-18,2024-02-24,7.0,Christian Carter,25.0,Male,Brazilian,Airbnb,900,Flight,600
+9,"Amsterdam, Netherlands",2020-12-11,2020-12-20,7.0,Linda Gross,31.0,Female,Dutch,Hotel,1200,Train,200
+10,"Dubai, United Arab Emirates",2023-09-11,2023-09-23,7.0,Eric Smith,39.0,Male,Emirati,Resort,2500,Flight,800
+11,"Cancun, Mexico",2022-12-04,2022-12-22,7.0,Emily Ford,27.0,Female,Mexican,Hotel,1000,Flight,500
+12,"Barcelona, Spain",2023-09-01,2023-09-23,7.0,Michael Jones,36.0,Male,Spanish,Airbnb,800,Train,100
+13,"Honolulu, Hawaii",2023-08-13,2023-08-23,8.0,Jennifer Francis,29.0,Female,Chinese,Resort,3000,Flight,1200
+14,"Berlin, Germany",2021-05-05,2021-05-21,9.0,Tyler Gardner,48.0,Male,German,Hotel,1400,Flight,700
+15,"Marrakech, Morocco",2024-07-13,2024-07-24,7.0,Caroline Brooks,26.0,Female,Moroccan,Riad,600,Flight,400
+16,"Edinburgh, Scotland",2022-02-18,2022-02-22,7.0,Timothy Simmons,32.0,Male,Scottish,Hotel,900,Train,150
+17,Paris,2023-10-24,2023-11-23,9.0,Allison Rice,30.0,Female,American,Hotel,$900 ,Plane,$400 
+18,Bali,2020-04-07,2020-04-20,10.0,Andrew Wilkerson,28.0,Male,Chinese,Resort,"$1,500 ",Plane,$700 
+19,London,2024-01-02,2024-01-24,6.0,Allison Ferguson,35.0,Female,British,Hotel,"$1,200 ",Train,$150 
+20,Tokyo,2021-03-10,2021-03-21,10.0,Terry Scott,45.0,Male,Japanese,Hotel,"$1,200 ",Plane,$800 
+21,New York,2024-03-23,2024-03-24,5.0,Jenna Lee,27.0,Female,American,Airbnb,$600 ,Bus,$100 
+22,Sydney,2022-05-09,2022-05-22,7.0,Jason Thompson,32.0,Male,Australian,Hotel,"$1,000 ",Plane,$600 
+23,Rome,2022-07-28,2022-08-22,7.0,Lisa Rogers,29.0,Female,Italian,Airbnb,$700 ,Train,$80 
+24,Bangkok,2021-02-10,2021-02-21,8.0,Brian Harrington,40.0,Male,Indian,Hostel,$400 ,Plane,$500 
+25,Paris,2020-10-24,2020-10-20,6.0,Kelli Dawson,24.0,Female,Vietnamese,Hotel,"$1,400 ",Train,$100 
+26,Hawaii,2023-03-09,2023-03-23,9.0,Matthew Fletcher,34.0,Male,Korean,Resort,"$2,000 ",Plane,$800 
+27,Barcelona,2020-03-08,2020-03-20,8.0,Rachael Davis,31.0,Female,Spanish,Hotel,"$1,100 ",Train,$150 
+28,Japan,2020-07-24,2020-08-20,8.0,Betty Ramsey,30.0,Female,American,Hotel,$800 ,Plane,$500 
+29,Thailand,2022-01-02,2022-01-22,7.0,Kevin Fleming,45.0,Male,Canadian,Hostel,$200 ,Train,$150 
+30,France,2021-01-13,2021-01-21,9.0,Matthew Anderson,25.0,Male,Korean,Airbnb,$600 ,Car rental,$300 
+31,Australia,2020-04-05,2020-04-20,13.0,Stephanie Martin,28.0,Female,British,Hotel,"$1,000 ",Car rental,$500 
+32,Brazil,2023-05-14,2023-05-23,9.0,Deanna Williams,33.0,Female,Australian,Hostel,$150 ,Bus,$50 
+33,Greece,2020-02-04,2020-02-20,8.0,Chad Hernandez,20.0,Male,American,Airbnb,$400 ,Plane,$600 
+34,Egypt,2024-03-04,2024-03-24,7.0,Amanda Lang,37.0,Female,Canadian,Hotel,$700 ,Train,$100 
+35,Mexico,2021-06-13,2021-06-21,10.0,Brandon Johnson,42.0,Male,British,Airbnb,$500 ,Plane,$800 
+36,Italy,2024-05-05,2024-05-24,6.0,Amy Mccoy,31.0,Female,American,Hostel,$180 ,Train,$120 
+37,Spain,2024-08-08,2024-08-24,8.0,Larry Reynolds,27.0,Male,Korean,Hotel,$900 ,Car rental,$400 
+38,Canada,2020-07-02,2020-07-20,7.0,Nichole Obrien,38.0,Female,Australian,Airbnb,$350 ,Bus,$75 
+39,"Paris, France",2024-03-05,2024-03-24,7.0,Jennifer Reed,25.0,Female,American,Hotel,1400,Plane,600
+40,"Sydney, Australia",2023-10-18,2023-10-23,7.0,Mark Rollins,33.0,Male,Canadian,Airbnb,800,Train,150
+41,"Tokyo, Japan",2024-07-04,2024-07-24,8.0,Connie Maldonado,28.0,Female,Chinese,Hostel,500,Plane,900
+42,"Cancun, Mexico",2023-03-05,2023-03-23,7.0,Christopher Moreno,45.0,Male,American,Resort,2200,Plane,800
+43,"Rio de Janeiro, Brazil",2022-05-16,2022-05-22,7.0,Colleen Clark,30.0,Female,Brazilian,Hotel,1200,Plane,700
+44,"London, UK",2020-11-13,2020-11-20,7.0,Tyler Contreras,55.0,Male,British,Airbnb,900,Train,100
+45,"Barcelona, Spain",2020-02-05,2020-02-20,7.0,Heidi Taylor,27.0,Female,Spanish,Hostel,600,Plane,600
+46,"New York City, USA",2023-09-01,2023-09-23,7.0,Kyle Perry,41.0,Male,American,Hotel,1500,Plane,500
+47,"Bangkok, Thailand",2022-08-01,2022-08-22,6.0,Angela Powers,29.0,Female,Indian,Airbnb,500,Bus,50
+48,"Vancouver, Canada",2023-08-29,2023-09-23,7.0,Seth Weaver,24.0,Male,Korean,Hostel,400,Train,150
+49,"Amsterdam, Netherlands",2022-05-01,2022-05-22,8.0,Shannon Foster,31.0,Female,Dutch,Hotel,1100,Plane,700
+50,"Paris, France",2021-01-22,2021-01-21,7.0,Laura Hernandez,31.0,Female,Canadian,Hotel,"$1,200 ",Train,$300 
+51,"Tokyo, Japan",2023-02-14,2023-02-23,10.0,Gerald Vance,25.0,Male,American,Hostel,$500 ,Bus,$100 
+52,"Sydney, AUS",2024-09-29,2024-10-24,7.0,Zoe Robertson,27.0,Female,South Korean,Airbnb,$900 ,Car rental,$200 
+53,"New York, USA",2024-05-28,2024-06-24,7.0,Donna Castillo,28.0,Female,Canadian,Hotel,"$1,400 ",Flight,$800 
+54,"Rio de Janeiro, Brazil",2020-08-24,2020-09-20,9.0,James Allen,30.0,Male,Brazilian,Airbnb,$800 ,Train,$150 
+55,"Bangkok, Thailand",2024-04-18,2024-04-24,8.0,Tiffany Adams,23.0,Female,Indian,Hostel,$400 ,Bus,$50 
+56,"London, UK",2023-05-29,2023-06-23,8.0,Robert Martinez,35.0,Male,British,Hotel,"$1,000 ",Train,$200 
+57,"Barcelona, Spain",2024-07-04,2024-07-24,8.0,Christina Sanders,29.0,Female,Spanish,Airbnb,$700 ,Car rental,$250 
+58,"Seoul, South Korea",2024-07-24,2024-08-24,8.0,Frank Hernandez,27.0,Male,South Korean,Hostel,$500 ,Subway,$20 
+59,"Los Angeles, USA",2024-10-02,2024-10-24,7.0,Alex Boone,26.0,Male,Chinese,Hotel,"$1,200 ",Car rental,$300 
+60,"Rome, Italy",2022-03-25,2022-04-22,8.0,Laura Liu,33.0,Female,Italian,Airbnb,$800 ,Train,$100 
+61,Paris,2020-05-03,2020-05-20,6.0,Cynthia Morris,35.0,Female,American,Hotel,1200,Plane,800
+62,Tokyo,2022-11-11,2022-11-22,7.0,James Contreras,28.0,Male,Japanese,Hostel,400,Train,300
+63,Cape Town,2023-04-19,2023-04-23,9.0,Margaret Young,29.0,Female,British,Vacation rental,800,Car rental,200
+64,Sydney,2023-03-18,2023-03-23,6.0,Steven Anthony,43.0,Male,Australian,Hotel,1500,Plane,1200
+65,Barcelona,2020-09-21,2020-09-20,7.0,Elizabeth Hughes,31.0,Female,Spanish,Vacation rental,900,Plane,700
+66,Bali,2024-03-29,2024-04-24,7.0,Christian Griffith,27.0,Male,American,Resort,2200,Plane,1000
+67,Paris,2021-08-29,2021-09-21,6.0,Judith Myers,39.0,Female,French,Hotel,1100,Train,200
+68,New York,2023-12-31,2024-01-24,6.0,Derek Flores,25.0,Male,American,Vacation rental,1000,Plane,800
+69,Bangkok,2022-11-27,2022-12-22,8.0,Susan Beck,33.0,Female,Indian,Hostel,300,Plane,700
+70,Rome,2024-04-25,2024-05-24,6.0,Elijah Thomas,41.0,Male,Italian,Hotel,1300,Train,100
+71,Bali,2022-05-15,2022-05-22,8.0,Elizabeth Nolan,37.0,Female,British,Resort,1800,Plane,1000
+72,,2024-02-05,,,Brittany,,,,,,,
+73,"Bali, Indonesia",2024-03-11,2024-03-24,7.0,Brittney Williams,35.0,Female,South Korean,Resort,500 USD,Plane,800 USD
+74,"Tokyo, Japan",2024-04-08,2024-04-24,8.0,Raymond Allen,29.0,Male,American,Hotel,1000 USD,Train,200 USD
+75,"Cancun, Mexico",2024-02-25,2024-03-24,7.0,Brittany Olson,42.0,Female,Mexican,Resort,800 USD,Plane,500 USD
+76,"Paris, France",2022-06-05,2022-06-22,7.0,James Ryan,46.0,Male,British,Hotel,1200 USD,Plane,700 USD
+77,"Cape Town, SA",2024-10-06,2024-10-24,9.0,Johnathan Vargas,31.0,Male,South African,Guesthouse,400 USD,Car,300 USD
+78,"Bali, Indonesia",2024-03-16,2024-03-24,7.0,Angela West,25.0,Female,Taiwanese,Resort,600 USD,Plane,700 USD
+79,"Sydney, Aus",2020-02-08,2020-02-20,7.0,Jerry Thomas,38.0,Male,Australian,Hotel,900 USD,Plane,600 USD
+80,"Bangkok, Thai",2020-07-08,2020-07-20,7.0,Brittney Smith,27.0,Female,Korean,Hotel,400 USD,Plane,400 USD
+81,"New York, USA",2021-12-13,2021-12-21,7.0,Mark Alvarez,60.0,Male,American,Hotel,1500 USD,Plane,1000 USD
+82,"Phuket, Thai",2022-08-01,2022-08-22,7.0,Lynn Juarez,32.0,Female,British,Resort,700 USD,Plane,800 USD
+83,"Rome, Italy",2024-05-16,2024-05-24,7.0,Jordan Smith,41.0,Male,American,Hotel,100,,
+84,Paris,2022-06-28,2022-07-22,6.0,Robert Gilbert,35.0,Male,American,Hotel,800 USD,Plane,500 USD
+85,Tokyo,2021-05-17,2021-05-21,10.0,Mary Thompson,28.0,Female,Korean,Airbnb,500 USD,Train,300 USD
+86,Bali,2021-03-21,2021-04-21,11.0,Carla Simon,42.0,Female,Spanish,Resort,1200 USD,Plane,700 USD
+87,Sydney,2020-08-02,2020-08-20,9.0,Kenneth Ford,45.0,Male,Australian,Hotel,900 USD,Plane,600 USD
+88,New York,2023-03-27,2023-04-23,6.0,Kathleen Martinez,31.0,Female,American,Airbnb,700 USD,Car rental,200 USD
+89,London,2021-03-22,2021-04-21,11.0,Jose Morris,29.0,Male,British,Hostel,300 USD,Plane,400 USD
+90,Dubai,2021-06-12,2021-06-21,8.0,Sandra Clark,24.0,Female,Emirati,Hotel,1000 USD,Plane,800 USD
+91,Bangkok,2020-09-29,2020-10-20,7.0,Joel Garcia,26.0,Male,Vietnamese,Airbnb,400 USD,Train,100 USD
+92,Rome,2024-05-19,2024-05-24,11.0,Misty Jones,30.0,Female,Italian,Hostel,200 USD,Plane,350 USD
+93,Bali,2024-07-20,2024-07-24,11.0,Jeffrey Miller,33.0,Male,Indonesian,Villa,1500 USD,Car rental,300 USD
+94,Seoul,2023-02-28,2023-03-23,10.0,Sharon Ward,27.0,Female,Korean,Hotel,800 USD,Train,150 USD
+95,Paris,2023-06-25,2023-06-23,5.0,Joseph Johnson,35.0,Male,USA,Hotel,$500 ,Plane,$800 
+96,Tokyo,2022-01-21,2022-01-22,9.0,Amber Bishop,28.0,Female,Canada,Airbnb,$400 ,Train,$200 
+97,Sydney,2024-08-10,2024-08-24,9.0,Christopher Weiss,45.0,Male,South Korea,Hostel,$200 ,Plane,"$1,200 "
+98,London,2021-04-26,2021-05-21,5.0,Amanda Payne,37.0,Female,UK,Hotel,$600 ,Plane,$700 
+99,New York,2022-05-23,2022-05-22,6.0,Christopher Walton,50.0,Male,China,Airbnb,$800 ,Car rental,$300 
+100,Rome,2022-03-03,2022-03-22,7.0,Heather Bell,31.0,Female,Taiwan,Hotel,$700 ,Plane,$900 
+101,Bangkok,2020-03-10,2020-03-20,8.0,James Kramer,42.0,Male,Japan,Hostel,$300 ,Train,$100 
+102,Cape Town,2020-08-26,2020-09-20,8.0,Lauren Lee,27.0,Female,Spain,Airbnb,$500 ,Plane,"$1,500 "
+103,Rio de Janeiro,2020-10-28,2020-11-20,7.0,Paul Garcia,33.0,Male,Brazil,Hotel,$900 ,Car rental,$400 
+104,Bali,2024-10-07,2024-10-24,6.0,Patricia Gonzalez,29.0,Female,South Korea,Villa,"$1,200 ",Plane,"$1,000 "
+105,Amsterdam,2021-05-08,2021-05-21,7.0,Juan Lewis,41.0,Male,Germany,Hotel,$600 ,Train,$150 
+106,Paris,2020-05-16,2020-05-20,5.0,Francisco Jones,35.0,Male,USA,Hotel,1000,Plane,800
+107,Tokyo,2021-03-02,2021-03-21,9.0,Wanda Paul,28.0,Female,South Korea,Airbnb,800,Train,500
+108,New York,2020-10-01,2020-10-20,5.0,Rodney Peterson,42.0,Male,Hong Kong,Hotel,1200,Car rental,200
+109,Bali,2020-09-24,2020-10-20,8.0,Theresa Miller,30.0,Female,Taiwan,Resort,1500,Plane,1200
+110,Sydney,2022-11-21,2022-11-22,9.0,James Neal,26.0,Male,Canada,Hostel,300,Plane,900
+111,London,2023-04-01,2023-04-23,5.0,Jessica Hall,38.0,Female,United Kingdom,Hotel,900,Train,150
+112,Phuket,2021-02-02,2021-02-21,7.0,Chad Cross,45.0,Male,Singapore,Villa,2000,Plane,700
+113,Rome,2020-05-24,2020-05-20,7.0,Sarah Carroll,31.0,Female,Italy,Hotel,1100,Train,250
+114,Santorini,2024-04-05,2024-04-24,7.0,Kenneth Kidd,27.0,Male,Greece,Airbnb,1000,Ferry,150
+115,Dubai,2020-05-01,2020-05-20,5.0,Laura Cooper,29.0,Female,United Arab Emirates,Hotel,1500,Car rental,300
+116,Phnom Penh,2021-06-11,2021-06-21,5.0,Jeffrey Norton,33.0,Male,Cambodia,Hostel,200,Plane,500
+117,"Tokyo, Japan",2024-01-28,2024-02-24,9.0,Tammy Fuller,32.0,Female,American,Hotel,1000,Plane,700
+118,"Paris, France",2022-06-09,2022-06-22,7.0,Johnathan Wilkinson,47.0,Male,Canadian,Hotel,1200,Train,500
+119,"Sydney, Aus",2020-11-16,2020-11-20,11.0,Mary Williams,26.0,Female,Chinese,Airbnb,800,Plane,1000
+120,"Rome, Italy",2020-03-12,2020-03-20,7.0,Caleb Craig,38.0,Male,Korean,Hotel,900,Train,400
+121,"Bali, Indonesia",2022-06-26,2022-07-22,10.0,Nancy Newman,29.0,Female,Korean,Hostel,500,Plane,800
+122,"Cancun, Mexico",2023-12-22,2023-12-23,8.0,Seth Smith,41.0,Male,American,Hotel,1300,Plane,600
+123,"Athens, Greece",2021-03-22,2021-04-21,10.0,Stacey Williams,35.0,Female,Korean,Airbnb,700,Plane,900
+124,"Tokyo, Japan",2022-08-12,2022-08-22,8.0,Keith Williams,24.0,Male,Korean,Hotel,1200,Plane,700
+125,"Sydney, Aus",2021-09-06,2021-09-21,10.0,Kim Simpson,30.0,Female,Chinese,Airbnb,900,Plane,1000
+126,"Paris, France",2020-11-15,2020-11-20,8.0,Franklin Ramsey,28.0,Male,American,Hostel,400,Plane,700
+127,"Bali, Indonesia",2022-06-06,2022-06-22,8.0,Diana Hanna,33.0,Female,Canadian,Hotel,800,Plane,800
+128,,2021-02-25,2021-03-21,8.0,Sierra,,,,,,Train,
+129,"Paris, France",2021-12-07,2021-12-21,6.0,Marc Cruz,35.0,Male,American,Hotel,5000,Plane,2500
+130,"Tokyo, Japan",2022-01-19,2022-01-22,8.0,Amanda Jones,28.0,Female,British,Airbnb,7000,Plane,1500
+131,"Cape Town, South Africa",2021-09-02,2021-09-21,15.0,Jon Berger,45.0,Male,South African,Hostel,3000,Train,2000
+132,"Sydney, Australia",2020-05-18,2020-05-20,8.0,Sarah Stewart,31.0,Female,Australian,Hotel,6000,Plane,3000
+133,"Rome, Italy",2022-09-03,2022-09-22,6.0,Bradley Clark,42.0,Male,Korean,Airbnb,4000,Bus,1500
+134,"New York City, USA",2020-07-29,2020-08-20,11.0,Carrie Mitchell,27.0,Female,American,Hotel,8000,Plane,2500
+135,"Rio de Janeiro, Brazil",2024-05-31,2024-06-24,8.0,Gerald Romero,37.0,Male,Brazilian,Hostel,2500,Train,2000
+136,"Vancouver, Canada",2024-02-21,2024-02-24,8.0,Donna Brown,29.0,Female,Canadian,Hotel,5000,Plane,3000
+137,"Bangkok, Thailand",2024-03-29,2024-04-24,8.0,Shawn Walker,34.0,Male,Chinese,Hostel,2000,Train,1000
+138,"Barcelona, Spain",2021-06-07,2021-06-21,8.0,Laura Wright,25.0,Female,Spanish,Airbnb,6000,Airplane,2500
+139,"Auckland, New Zealand",2023-08-16,2023-08-23,8.0,Michael Holmes,39.0,Male,New Zealander,Hotel,7000,Train,2500
+140,"Lisbon, Portugal",2022-04-09,2022-04-22,6.0,Andrew Pearson,32.0,Male,Portuguese,Hotel,4000,Train,2000
+141,"Berlin, Germany",2020-02-26,2020-03-20,8.0,Lisa Becker,28.0,Female,German,Hostel,3000,Train,1500
+142,"Dubai, UAE",2022-07-23,2022-08-22,15.0,Scott Short,35.0,Male,Emirati,Hotel,6000,Flight,3000
+143,"Moscow, Russia",2022-07-25,2022-08-22,8.0,Julie Davis,30.0,Female,Russian,Airbnb,5000,Car,2000
+144,"Seoul, South Korea",2020-10-22,2020-10-20,6.0,Rachael Olson,27.0,Female,Korean,Hotel,7000,Train,3500
+145,"Buenos Aires, Argentina",2024-05-30,2024-06-24,8.0,Paul Thornton,40.0,Male,Argentinian,Hostel,2000,Plane,1500
+146,"Cape Town, South Africa",2024-04-02,2024-04-24,3.0,Jesse Norton,33.0,Male,South African,Hotel,6000,Subway,3000
+147,"Mexico City, Mexico",2024-05-10,2024-05-24,5.0,Brandy Simmons,29.0,Female,Mexican,Airbnb,4000,Plane,2000
+148,"Istanbul, Turkey",2022-06-23,2022-06-22,3.0,Evan Rios,35.0,Male,Turkish,Hotel,5000,Subway,2500
+149,"Vienna, Austria",2022-06-21,2022-06-22,6.0,April Nelson,28.0,Female,Austrian,Hostel,3000,Flight,1500
+150,"Singapore, Singapore",2021-02-05,2021-02-21,8.0,Manuel Coleman,32.0,Male,Singaporean,Hotel,7000,Subway,3500
+151,"Zurich, Switzerland",2024-01-31,2024-02-24,5.0,Laura Morse,28.0,Female,Swiss,Airbnb,5000,Subway,2000
+152,"Sydney, Australia",2024-02-15,2024-02-24,4.0,Laura Phelps,27.0,Female,Australian,Hotel,6000,Plane,3000
+153,"Tokyo, Japan",2020-08-14,2020-08-20,4.0,Sean Stone,35.0,Male,Japanese,Hostel,4000,Train,2000
+154,"Paris, France",2024-02-02,2024-02-24,3.0,Nancy Walker,30.0,Female,French,Hotel,7000,Bus,3500
+155,"New York City, USA",2023-07-20,2023-07-23,4.0,James White,40.0,Male,American,Airbnb,5000,Bus,2000
+156,"London, UK",2023-04-07,2023-04-23,5.0,Amy Peterson,28.0,Female,British,Hotel,6000,Plane,3000
+157,"Rome, Italy",2022-01-04,2022-01-22,7.0,Andrew Martin,35.0,Male,Italian,Hostel,4000,Plane,2000
+158,"Bangkok, Thailand",2020-05-28,2020-06-20,8.0,Katherine Lee,30.0,Female,Vietnamese,Hotel,5000,Bus,2500
+159,"Barcelona, Spain",2021-06-08,2021-06-21,8.0,Ryan Rodriguez,32.0,Male,Spanish,Airbnb,6000,Flight,3000
+160,"Dubai, UAE",2021-08-15,2021-08-21,6.0,Lisa Ruiz,28.0,Female,Emirati,Hotel,7000,Train,3500
+161,"Berlin, Germany",2020-11-22,2020-11-20,4.0,Bradley Ford,35.0,Male,German,Hostel,4000,Subway,2000
+162,"Lisbon, Portugal",2024-10-17,2024-10-24,4.0,Steven Gates,30.0,Male,Portuguese,Hotel,5000,Plane,2500
+163,"Moscow, Russia",2024-07-17,2024-07-24,8.0,Victoria Castillo,28.0,Female,Russian,Airbnb,6000,Plane,3000
+164,"Seoul, South Korea",2024-08-20,2024-08-24,4.0,Harold Foley,32.0,Male,Korean,Hotel,7000,Subway,3500
+165,"Buenos Aires, Argentina",2021-12-03,2021-12-21,6.0,Kimberly Bush,30.0,Female,Argentinian,Hostel,4000,Flight,2000
+166,"Cape Town, South Africa",2024-03-14,2024-03-24,7.0,Richard Ho,35.0,Male,South African,Hotel,5000,Plane,2500
+167,"Mexico City, Mexico",2021-07-22,2021-07-21,9.0,Sonia Decker,28.0,Female,Mexican,Airbnb,6000,Train,3000
+168,"Istanbul, Turkey",2024-03-21,2024-03-24,5.0,Jason Walker,32.0,Male,Turkish,Hotel,7000,Train,3500
+169,"Vienna, Austria",2022-03-17,2022-03-22,7.0,Tiffany Reed,30.0,Female,Austrian,Hostel,4000,Subway,2000
+170,"Singapore, Singapore",2024-05-03,2024-05-24,3.0,Eric Ware,35.0,Male,Singaporean,Hotel,5000,Flight,2500
+171,"Zurich, Switzerland",2021-11-28,2021-12-21,4.0,Angela Powell,28.0,Female,Swiss,Airbnb,6000,Car,3000
+172,"Sydney, Australia",2023-05-17,2023-05-23,8.0,Tina Cervantes,30.0,Female,Australian,Hotel,7000,Flight,3500
+173,"Tokyo, Japan",2021-02-11,2021-02-21,6.0,Brent Robinson,32.0,Male,Japanese,Hostel,4000,Flight,2000
+174,"Paris, France",2023-11-10,2023-11-23,4.0,Anna Carr,35.0,Female,French,Hotel,5000,Plane,2500
+175,"New York City, USA",2023-01-18,2023-01-23,8.0,John Young,28.0,Male,American,Airbnb,6000,Bus,3000
+176,"London, UK",2020-05-01,2020-05-20,8.0,Barbara Becker,30.0,Female,British,Hotel,7000,Flight,3500
+177,"Rome, Italy",2020-10-08,2020-10-20,9.0,William Nichols,32.0,Male,Italian,Hostel,4000,Train,2000
+178,"Bangkok, Thailand",2023-09-19,2023-09-23,8.0,Emily Hansen,35.0,Female,Vietnamese,Hotel,5000,Flight,2500
+179,"Barcelona, Spain",2020-03-23,2020-03-20,5.0,Curtis Lewis,28.0,Male,Spanish,Airbnb,6000,Plane,3000
+180,"Dubai, UAE",2020-05-03,2020-05-20,9.0,Caroline Williams,30.0,Female,Emirati,Hotel,7000,Car,3500
+181,"Berlin, Germany",2021-05-14,2021-05-21,9.0,Aaron Woods,32.0,Male,German,Hostel,4000,Flight,2000
+182,"Lisbon, Portugal",2020-05-15,2020-05-20,8.0,Matthew Davenport,35.0,Male,Portuguese,Hotel,5000,Flight,2500
+183,"Moscow, Russia",2020-01-30,2020-02-20,9.0,Brittany Johnson,30.0,Female,Russian,Airbnb,6000,Car,3000
+184,"Seoul, South Korea",2020-10-10,2020-10-20,8.0,George Marquez,28.0,Male,Korean,Hotel,7000,Bus,3500
+185,"Buenos Aires, Argentina",2024-10-24,2024-11-24,9.0,Danielle Shepard,32.0,Female,Argentinian,Hostel,4000,Bus,2000
+186,"Cape Town, South Africa",2022-12-06,2022-12-22,9.0,Patrick Garcia,30.0,Male,South African,Hotel,5000,Bus,2500
+187,"Mexico City, Mexico",2023-10-07,2023-10-23,6.0,Crystal Smith,35.0,Female,Mexican,Airbnb,6000,Flight,3000
+188,"Istanbul, Turkey",2021-02-26,2021-03-21,9.0,Jorge Miller,28.0,Male,Turkish,Hotel,7000,Flight,3500
+189,"Vienna, Austria",2021-06-09,2021-06-21,3.0,Nicole Edwards,32.0,Female,Austrian,Hostel,4000,Train,2000
+190,"Singapore, Singapore",2020-12-10,2020-12-20,7.0,Darius Williams,30.0,Male,Singaporean,Hotel,5000,Plane,2500
+191,"Zurich, Switzerland",2022-12-17,2022-12-22,8.0,Melissa Church,35.0,Female,Swiss,Airbnb,6000,Plane,3000
+192,"Sydney, Australia",2023-11-18,2023-11-23,6.0,Alexandra Green,28.0,Female,Australian,Hotel,7000,Subway,3500
+193,"Tokyo, Japan",2021-02-24,2021-02-21,4.0,Edgar Glass,30.0,Male,Japanese,Hostel,4000,Subway,2000
+194,"Paris, France",2020-02-07,2020-02-20,6.0,Angela Khan,32.0,Female,French,Hotel,5000,Train,2500
+195,"New York City, USA",2022-10-14,2022-10-22,8.0,Christopher Lambert,35.0,Male,American,Airbnb,6000,Flight,3000
+196,"London, UK",2023-10-23,2023-10-23,6.0,Courtney Johnson,28.0,Female,British,Hotel,7000,Car,3500
+197,"Rome, Italy",2023-02-13,2023-02-23,4.0,Logan Dominguez,30.0,Male,Italian,Hostel,4000,Train,2000
+198,"Bangkok, Thailand",2023-01-07,2023-01-23,3.0,Kathryn Hubbard,32.0,Female,Vietnamese,Hotel,5000,Train,2500
+199,"Barcelona, Spain",2023-03-19,2023-03-23,5.0,Richard Morris,35.0,Male,Spanish,Airbnb,6000,Subway,3000
+200,"Dubai, UAE",2024-07-31,2024-08-24,4.0,Rachel Patrick,28.0,Female,Emirati,Hotel,7000,Car,3500
+201,"Berlin, Germany",2020-03-02,2020-03-20,3.0,Michael Owens,30.0,Male,German,Hostel,4000,Flight,2000
+202,"Lisbon, Portugal",2023-02-20,2023-02-23,5.0,James Bailey,32.0,Male,Portuguese,Hotel,5000,Flight,2500
+203,"Moscow, Russia",2021-04-24,2021-04-21,3.0,Kristi Martinez,35.0,Female,Russian,Airbnb,6000,Subway,3000
+204,"Seoul, South Korea",2023-06-26,2023-07-23,5.0,Michael Poole,30.0,Male,Korean,Hotel,7000,Train,3500
+205,"Buenos Aires, Argentina",2022-11-07,2022-11-22,4.0,Lisa Taylor,28.0,Female,Argentinian,Hostel,4000,Bus,2000
+206,"Cape Town, South Africa",2021-02-21,2021-03-21,8.0,Nathan Hart,32.0,Male,South African,Hotel,5000,Train,2500
+207,"Mexico City, Mexico",2020-02-26,2020-03-20,9.0,Sarah Phillips,30.0,Female,Mexican,Airbnb,6000,Plane,3000
+208,"Istanbul, Turkey",2022-11-13,2022-11-22,8.0,Nathan Elliott,35.0,Male,Turkish,Hotel,7000,Subway,3500
+209,"Vienna, Austria",2020-08-29,2020-09-20,7.0,Miranda Howell,28.0,Female,Austrian,Hostel,4000,Plane,2000
+210,"Singapore, Singapore",2024-03-23,2024-03-24,7.0,Michael Ray,32.0,Male,Singaporean,Hotel,5000,Flight,2500
+211,"Zurich, Switzerland",2022-03-14,2022-03-22,5.0,Deborah Stevens,30.0,Female,Swiss,Airbnb,6000,Train,3000
+212,"Sydney, Australia",2023-04-17,2023-04-23,7.0,Anna Williams,35.0,Female,Australian,Hotel,7000,Flight,3500
+213,"Tokyo, Japan",2023-07-14,2023-07-23,6.0,Jeffery Luna,28.0,Male,Japanese,Hostel,4000,Bus,2000
+214,"Paris, France",2023-04-21,2023-04-23,3.0,Jennifer Powell,30.0,Female,French,Hotel,5000,Train,2500
+215,"New York City, USA",2021-09-18,2021-09-21,8.0,Mark Willis,32.0,Male,American,Airbnb,6000,Bus,3000
+216,"London, UK",2021-02-24,2021-03-21,6.0,Allison Kelley,35.0,Female,British,Hotel,7000,Flight,3500
+217,"Rome, Italy",2022-11-10,2022-11-22,9.0,Joseph Walsh,28.0,Male,Italian,Hostel,4000,Flight,2000
+218,"Bangkok, Thailand",2020-08-28,2020-09-20,5.0,Regina Rasmussen,30.0,Female,Vietnamese,Hotel,5000,Bus,2500
+219,"Barcelona, Spain",2022-09-17,2022-09-22,9.0,Mark Moran,32.0,Male,Spanish,Airbnb,6000,Car,3000
+220,"Dubai, UAE",2022-02-05,2022-02-22,3.0,Lisa Gonzalez,35.0,Female,Emirati,Hotel,7000,Plane,3500
+221,"Berlin, Germany",2020-07-31,2020-08-20,5.0,Stuart Lewis,28.0,Male,German,Hostel,4000,Flight,2000
+222,"Lisbon, Portugal",2022-10-19,2022-10-22,5.0,Christopher Richardson,30.0,Male,Portuguese,Hotel,5000,Train,2500
+223,"Moscow, Russia",2022-07-23,2022-08-22,9.0,Leslie Molina,32.0,Female,Russian,Airbnb,6000,Plane,3000
+224,"Seoul, South Korea",2020-01-02,2020-01-20,5.0,Andrew White,35.0,Male,Korean,Hotel,7000,Flight,3500
+225,"Buenos Aires, Argentina",2023-03-28,2023-04-23,4.0,Erica Robinson,28.0,Female,Argentinian,Hostel,4000,Subway,2000
+226,"Cape Town, South Africa",2023-05-16,2023-05-23,3.0,Steven Fritz,30.0,Male,South African,Hotel,5000,Plane,2500
+227,"Mexico City, Mexico",2023-09-26,2023-10-23,9.0,Diana Sharp,32.0,Female,Mexican,Airbnb,6000,Car,3000
+228,"Istanbul, Turkey",2023-11-14,2023-11-23,3.0,Anthony Pope,30.0,Male,Turkish,Hotel,7000,Train,3500
+229,"Vienna, Austria",2021-07-02,2021-07-21,4.0,Carol Rodriguez,35.0,Female,Austrian,Hostel,4000,Plane,2000
+230,"Singapore, Singapore",2021-11-28,2021-12-21,3.0,James Richardson,28.0,Male,Singaporean,Hotel,5000,Subway,2500
+231,"Zurich, Switzerland",2021-01-26,2021-02-21,6.0,Susan Jones,30.0,Female,Swiss,Airbnb,140,Flight,2000
+232,"Berlin, Germany",2022-03-28,2022-04-22,5.0,Dawn Williams,28.0,Female,German,Hostel,3000,Subway,1500
+233,"Dubai, UAE",2021-04-17,2021-04-21,6.0,David Johns,35.0,Male,Emirati,Hotel,6000,Plane,3000
+234,"Moscow, Russia",2024-05-18,2024-05-24,3.0,Kimberly Jones,30.0,Female,Russian,Airbnb,5000,Car,2000
+235,"Seoul, South Korea",2020-01-03,2020-01-20,6.0,Tanya Daniel,27.0,Female,Korean,Hotel,7000,Flight,3500
+236,"Buenos Aires, Argentina",2024-04-17,2024-04-24,3.0,Jack Graham,40.0,Male,Argentinian,Hostel,2000,Car,1500
+237,"Cape Town, South Africa",2023-05-07,2023-05-23,5.0,Clinton Bonilla,33.0,Male,South African,Hotel,6000,Car,3000
+238,"Mexico City, Mexico",2020-03-25,2020-03-20,5.0,Shirley Brewer,29.0,Female,Mexican,Airbnb,4000,Bus,2000
+239,"Istanbul, Turkey",2021-10-17,2021-10-21,8.0,Anthony Bryant,35.0,Male,Turkish,Hotel,5000,Bus,2500
+240,"Vienna, Austria",2023-06-18,2023-06-23,7.0,Grace Williams,28.0,Female,Austrian,Hostel,3000,Subway,1500
+241,"Singapore, Singapore",2021-08-12,2021-08-21,6.0,Thomas Smith,32.0,Male,Singaporean,Hotel,7000,Bus,3500
+242,"Zurich, Switzerland",2023-12-05,2023-12-23,5.0,Sharon Dawson,28.0,Female,Swiss,Airbnb,5000,Train,2000
+243,"Sydney, Australia",2020-09-17,2020-09-20,3.0,Stephanie Brown,27.0,Female,Australian,Hotel,6000,Bus,3000
+244,"Tokyo, Japan",2022-03-19,2022-03-22,7.0,Brian Santos,35.0,Male,Japanese,Hostel,4000,Car,2000
+245,"Paris, France",2021-12-22,2021-12-21,4.0,Nicole Smith,30.0,Female,French,Hotel,7000,Train,3500
+246,"New York City, USA",2022-04-14,2022-04-22,9.0,Blake Shelton,40.0,Male,American,Airbnb,5000,Plane,2000
+247,"London, UK",2023-09-10,2023-09-23,6.0,Danielle Murphy,28.0,Female,British,Hotel,6000,Car,3000
+248,"Rome, Italy",2020-01-11,2020-01-20,5.0,Dennis Lambert,35.0,Male,Italian,Hostel,4000,Car,2000
+249,"Bangkok, Thailand",2022-05-09,2022-05-22,4.0,Kelly Baker,30.0,Female,Vietnamese,Hotel,5000,Train,2500
+250,"Barcelona, Spain",2020-01-07,2020-01-20,5.0,Shawn Harris,32.0,Male,Spanish,Airbnb,6000,Car,3000
+251,"Dubai, UAE",2021-11-04,2021-11-21,4.0,Julie Lopez,28.0,Female,Emirati,Hotel,7000,Plane,3500
+252,"Berlin, Germany",2022-01-10,2022-01-22,5.0,Michael Robles,35.0,Male,German,Hostel,4000,Flight,2000
+253,"Lisbon, Portugal",2024-05-06,2024-05-24,9.0,Douglas Peterson,30.0,Male,Portuguese,Hotel,5000,Car,2500
+254,"Moscow, Russia",2021-01-28,2021-02-21,7.0,Cynthia Griffith,28.0,Female,Russian,Airbnb,6000,Train,3000
+255,"Seoul, South Korea",2022-08-28,2022-09-22,4.0,Jacob Hale,32.0,Male,Korean,Hotel,7000,Subway,3500
+256,"Buenos Aires, Argentina",2021-06-22,2021-06-21,5.0,Sheila Rogers,30.0,Female,Argentinian,Hostel,4000,Bus,2000
+257,"Cape Town, South Africa",2024-02-14,2024-02-24,6.0,Jason Vance,35.0,Male,South African,Hotel,5000,Flight,2500
+258,"Mexico City, Mexico",2023-03-05,2023-03-23,5.0,Mary Nielsen,28.0,Female,Mexican,Airbnb,6000,Subway,3000
+259,"Istanbul, Turkey",2023-07-31,2023-08-23,3.0,Jeremy Turner,32.0,Male,Turkish,Hotel,7000,Plane,3500
+260,"Vienna, Austria",2020-11-03,2020-11-20,9.0,Erika Raymond,30.0,Female,Austrian,Hostel,4000,Car,2000
+261,"Singapore, Singapore",2020-07-06,2020-07-20,3.0,Patrick Flores,35.0,Male,Singaporean,Hotel,5000,Bus,2500
+262,"Zurich, Switzerland",2020-06-15,2020-06-20,8.0,Erika Glass,28.0,Female,Swiss,Airbnb,6000,Car,3000
+263,"Sydney, Australia",2020-03-10,2020-03-20,5.0,Nicole Freeman,30.0,Female,Australian,Hotel,7000,Car,3500
+264,"Tokyo, Japan",2021-08-01,2021-08-21,6.0,Robert Williamson,32.0,Male,Japanese,Hostel,4000,Car,2000
+265,"Paris, France",2022-07-02,2022-07-22,3.0,Jaime Martin,35.0,Female,French,Hotel,5000,Bus,2500
+266,"New York City, USA",2023-09-26,2023-10-23,9.0,Stephen Myers,28.0,Male,American,Airbnb,6000,Flight,3000
+267,"London, UK",2020-05-29,2020-06-20,3.0,Rebecca Jones,30.0,Female,British,Hotel,7000,Plane,3500
+268,"Rome, Italy",2020-01-03,2020-01-20,6.0,Jacob Skinner,32.0,Male,Italian,Hostel,4000,Flight,2000
+269,"Bangkok, Thailand",2024-09-22,2024-09-24,3.0,Leslie Mcintyre,35.0,Female,Vietnamese,Hotel,5000,Train,2500
+270,"Barcelona, Spain",2023-04-14,2023-04-23,8.0,John Smith,28.0,Male,Spanish,Airbnb,6000,Train,3000
+271,"Dubai, UAE",2021-04-21,2021-04-21,9.0,Lauren Robinson,30.0,Female,Emirati,Hotel,7000,Subway,3500
+272,"Berlin, Germany",2023-09-22,2023-09-23,5.0,Dean Adkins,32.0,Male,German,Hostel,4000,Flight,2000
+273,"Lisbon, Portugal",2020-04-15,2020-04-20,9.0,Dakota Taylor,35.0,Male,Portuguese,Hotel,5000,Train,2500
+274,"Moscow, Russia",2020-06-30,2020-07-20,4.0,Patricia Huff,30.0,Female,Russian,Airbnb,6000,Car,3000
+275,"Seoul, South Korea",2023-07-10,2023-07-23,7.0,Brian Hill,28.0,Male,Korean,Hotel,7000,Car,3500
+276,"Buenos Aires, Argentina",2024-09-19,2024-09-24,4.0,Nancy Davis,32.0,Female,Argentinian,Hostel,4000,Car,2000
+277,"Cape Town, South Africa",2021-12-04,2021-12-21,3.0,Tyler Carlson,30.0,Male,South African,Hotel,5000,Train,2500
+278,"Mexico City, Mexico",2023-02-07,2023-02-23,5.0,Taylor Tran,35.0,Female,Mexican,Airbnb,6000,Bus,3000
+279,"Istanbul, Turkey",2021-12-13,2021-12-21,4.0,Michael Shepard,28.0,Male,Turkish,Hotel,7000,Bus,3500
+280,"Vienna, Austria",2020-05-21,2020-05-20,3.0,Jennifer Hill,32.0,Female,Austrian,Hostel,4000,Flight,2000
+281,"Singapore, Singapore",2022-03-07,2022-03-22,5.0,Andrew Brown,30.0,Male,Singaporean,Hotel,5000,Train,2500
+282,"Zurich, Switzerland",2024-09-26,2024-10-24,5.0,Crystal Perez,35.0,Female,Swiss,Airbnb,6000,Flight,3000
+283,"Sydney, Australia",2020-03-25,2020-04-20,7.0,Sheryl Brooks,28.0,Female,Australian,Hotel,7000,Train,3500
+284,"Tokyo, Japan",2021-10-17,2021-10-21,4.0,Kevin Bowen,30.0,Male,Japanese,Hostel,4000,Train,2000
+285,"Paris, France",2022-03-21,2022-03-22,5.0,Victoria Jimenez,32.0,Female,French,Hotel,5000,Train,2500
+286,"New York City, USA",2021-10-06,2021-10-21,8.0,Ronald Lopez,35.0,Male,American,Airbnb,6000,Bus,3000
+287,"London, UK",2020-12-05,2020-12-20,4.0,Miranda Gregory,28.0,Female,British,Hotel,7000,Subway,3500
+288,"Rome, Italy",2023-02-14,2023-02-23,6.0,Charles Greene,30.0,Male,Italian,Hostel,4000,Train,2000
+289,"Bangkok, Thailand",2024-09-24,2024-09-24,6.0,Jacqueline Harrell,32.0,Female,Vietnamese,Hotel,5000,Bus,2500
+290,"Barcelona, Spain",2020-03-05,2020-03-20,5.0,Jason Nelson,35.0,Male,Spanish,Airbnb,6000,Car,3000
+291,"Dubai, UAE",2024-01-17,2024-01-24,9.0,Penny Richardson,28.0,Female,Emirati,Hotel,7000,Train,3500
+292,"Berlin, Germany",2024-05-24,2024-06-24,9.0,Walter Heath,30.0,Male,German,Hostel,4000,Car,2000
+293,"Lisbon, Portugal",2022-10-04,2022-10-22,9.0,Derrick Adams,32.0,Male,Portuguese,Hotel,5000,Plane,2500
+294,"Moscow, Russia",2021-09-21,2021-09-21,8.0,Kelly Anderson,35.0,Female,Russian,Airbnb,6000,Train,3000
+295,"Seoul, South Korea",2021-05-03,2021-05-21,9.0,Samuel Robinson,30.0,Male,Korean,Hotel,7000,Plane,3500
+296,"Buenos Aires, Argentina",2023-05-05,2023-05-23,8.0,Carolyn Ali,28.0,Female,Argentinian,Hostel,4000,Train,2000
+297,"Cape Town, South Africa",2023-03-02,2023-03-23,7.0,Ian Mckenzie,32.0,Male,South African,Hotel,5000,Car,2500
+298,"Mexico City, Mexico",2021-06-16,2021-06-21,8.0,Rebecca Perez,30.0,Female,Mexican,Airbnb,6000,Bus,3000
+299,"Istanbul, Turkey",2024-01-11,2024-01-24,9.0,Anthony Dalton,35.0,Male,Turkish,Hotel,7000,Subway,3500
+300,"Vienna, Austria",2024-01-31,2024-02-24,4.0,Jessica Rowland,28.0,Female,Austrian,Hostel,4000,Plane,2000
+301,"Singapore, Singapore",2022-09-17,2022-09-22,6.0,Kenneth Blair,32.0,Male,Singaporean,Hotel,5000,Flight,2500
+302,"Zurich, Switzerland",2020-06-04,2020-06-20,9.0,Margaret Hall,30.0,Female,Swiss,Airbnb,6000,Plane,3000
+303,"Sydney, Australia",2021-08-04,2021-08-21,8.0,Patricia Caldwell,35.0,Female,Australian,Hotel,7000,Flight,3500
+304,"Tokyo, Japan",2021-03-04,2021-03-21,4.0,Danny Miller,28.0,Male,Japanese,Hostel,4000,Bus,2000
+305,"Paris, France",2021-11-03,2021-11-21,9.0,Kathy Rubio,30.0,Female,French,Hotel,5000,Flight,2500
+306,"New York City, USA",2020-03-27,2020-04-20,9.0,Timothy Perez,32.0,Male,American,Airbnb,6000,Flight,3000
+307,"London, UK",2022-06-17,2022-06-22,9.0,Nicole Harris,35.0,Female,British,Hotel,7000,Bus,3500
+308,"Rome, Italy",2021-03-18,2021-03-21,3.0,William Dixon,28.0,Male,Italian,Hostel,4000,Train,2000
+309,"Bangkok, Thailand",2023-03-08,2023-03-23,9.0,Rachael Hunt,30.0,Female,Vietnamese,Hotel,5000,Bus,2500
+310,"Barcelona, Spain",2020-05-07,2020-05-20,4.0,Zachary Chandler,32.0,Male,Spanish,Airbnb,6000,Bus,3000
+311,"Dubai, UAE",2022-03-20,2022-03-22,9.0,Deborah Miranda,35.0,Female,Emirati,Hotel,7000,Car,3500
+312,"Berlin, Germany",2024-06-10,2024-06-24,4.0,Daniel Turner,28.0,Male,German,Hostel,4000,Plane,2000
+313,"Lisbon, Portugal",2024-07-29,2024-08-24,5.0,Matthew Roberts,30.0,Male,Portuguese,Hotel,5000,Subway,2500
+314,"Moscow, Russia",2021-06-24,2021-07-21,8.0,Gabrielle Vargas,32.0,Female,Russian,Airbnb,6000,Bus,3000
+315,"Seoul, South Korea",2021-11-13,2021-11-21,5.0,Melvin Mitchell,35.0,Male,Korean,Hotel,7000,Plane,3500
+316,"Buenos Aires, Argentina",2022-02-08,2022-02-22,7.0,Julie Maddox,28.0,Female,Argentinian,Hostel,4000,Flight,2000
+317,"Cape Town, South Africa",2022-08-12,2022-08-22,9.0,Michael Hernandez,30.0,Male,South African,Hotel,5000,Flight,2500
+318,"Mexico City, Mexico",2020-05-06,2020-05-20,7.0,Rachel Daniels,32.0,Female,Mexican,Airbnb,6000,Subway,3000
+319,"Istanbul, Turkey",2024-05-12,2024-05-24,5.0,Gregory Morgan,30.0,Male,Turkish,Hotel,7000,Flight,3500
+320,"Vienna, Austria",2023-01-22,2023-01-23,8.0,Olivia Sanford,35.0,Female,Austrian,Hostel,4000,Flight,2000
+321,"Singapore, Singapore",2023-11-27,2023-11-23,3.0,Michael Pope,28.0,Male,Singaporean,Hotel,5000,Plane,2500
+322,"Zurich, Switzerland",2022-04-11,2022-04-22,9.0,Stephanie Allen,30.0,Female,Swiss,Airbnb,2000,Train,5000
+323,"Sydney, Australia",2024-01-12,2024-01-24,9.0,Christina Hawkins,35.0,Female,Australian,Hotel,7000,Plane,3500
+324,"Tokyo, Japan",2020-07-17,2020-07-20,8.0,Jacob Wilson,28.0,Male,Japanese,Hostel,4000,Plane,2000
+325,"Paris, France",2023-02-16,2023-02-23,3.0,Nicole Jones,30.0,Female,French,Hotel,5000,Train,2500
+326,"New York City, USA",2024-01-04,2024-01-24,6.0,Grant Hawkins,32.0,Male,American,Airbnb,6000,Plane,3000
+327,"London, UK",2024-04-25,2024-04-24,5.0,Deborah Shepherd,35.0,Female,British,Hotel,7000,Plane,3500
+328,"Rome, Italy",2022-01-04,2022-01-22,3.0,Timothy Allen,28.0,Male,Italian,Hostel,4000,Bus,2000
+329,"Bangkok, Thailand",2023-03-04,2023-03-23,6.0,Cindy Lawrence,30.0,Female,Vietnamese,Hotel,5000,Flight,2500
+330,"Barcelona, Spain",2021-05-29,2021-06-21,7.0,Kevin Phillips,32.0,Male,Spanish,Airbnb,6000,Train,3000
+331,"Dubai, UAE",2024-05-15,2024-05-24,7.0,Jessica Lawrence,35.0,Female,Emirati,Hotel,7000,Subway,3500
+332,"Berlin, Germany",2022-09-28,2022-10-22,9.0,Patrick Benjamin,28.0,Male,German,Hostel,4000,Flight,2000
+333,"Lisbon, Portugal",2022-02-01,2022-02-22,7.0,Kevin Beck,30.0,Male,Portuguese,Hotel,5000,Flight,2500
+334,"Moscow, Russia",2023-09-10,2023-09-23,8.0,Karen Wright,32.0,Female,Russian,Airbnb,6000,Bus,3000
+335,"Seoul, South Korea",2021-03-10,2021-03-21,3.0,Chase Butler,35.0,Male,Korean,Hotel,7000,Subway,3500
+336,"Buenos Aires, Argentina",2022-10-06,2022-10-22,7.0,Alice Fox,28.0,Female,Argentinian,Hostel,4000,Plane,2000
+337,"Cape Town, South Africa",2020-08-28,2020-09-20,8.0,Alvin Moore,30.0,Male,South African,Hotel,5000,Subway,2500
+338,"Mexico City, Mexico",2021-02-02,2021-02-21,6.0,Angela Allen,32.0,Female,Mexican,Airbnb,6000,Car,3000
+339,"Istanbul, Turkey",2021-10-25,2021-10-21,3.0,Eddie Larsen,30.0,Male,Turkish,Hotel,7000,Plane,3500
+340,"Vienna, Austria",2024-09-24,2024-09-24,6.0,Stephanie Fuentes,35.0,Female,Austrian,Hostel,4000,Train,2000
+341,"Singapore, Singapore",2020-10-18,2020-10-20,7.0,Benjamin Henson,28.0,Male,Singaporean,Hotel,5000,Car,2500
+342,"Zurich, Switzerland",2021-06-19,2021-06-21,3.0,Lauren Hunter,30.0,Female,Swiss,Airbnb,6000,Subway,3000
+343,"Sydney, Australia",2021-12-24,2022-01-22,8.0,Christine Gross,35.0,Female,Australian,Hotel,7000,Flight,3500
+344,"Tokyo, Japan",2024-06-06,2024-06-24,4.0,Richard Peterson,28.0,Male,Japanese,Hostel,4000,Bus,2000
+345,"Paris, France",2020-06-27,2020-07-20,4.0,Lisa Roach,30.0,Female,French,Hotel,5000,Plane,2500
+346,"New York City, USA",2021-01-16,2021-01-21,5.0,Charles Erickson,32.0,Male,American,Airbnb,6000,Flight,3000
+347,"London, UK",2021-02-16,2021-02-21,8.0,Lori Patel,35.0,Female,British,Hotel,7000,Subway,3500
+348,"Rome, Italy",2024-03-31,2024-04-24,3.0,Steve Flynn,28.0,Male,Italian,Hostel,4000,Plane,2000
+349,"Bangkok, Thailand",2022-07-01,2022-07-22,4.0,Kathleen Nichols,30.0,Female,Vietnamese,Hotel,5000,Flight,2500
+350,"Barcelona, Spain",2021-01-24,2021-01-21,3.0,Joel Wood,32.0,Male,Spanish,Airbnb,6000,Subway,3000
+351,"Dubai, UAE",2020-10-24,2020-10-20,4.0,Jo Martin,35.0,Female,Emirati,Hotel,7000,Flight,3500
+352,"Berlin, Germany",2022-05-02,2022-05-22,4.0,Gregory Miles,28.0,Male,German,Hostel,4000,Flight,2000
+353,"Lisbon, Portugal",2021-09-24,2021-09-21,5.0,Keith Perez,30.0,Male,Portuguese,Hotel,5000,Train,2500
+354,"Moscow, Russia",2021-09-19,2021-09-21,7.0,Melinda Proctor,32.0,Female,Russian,Airbnb,6000,Car,3000
+355,"Seoul, South Korea",2020-10-13,2020-10-20,5.0,Michael Hall,35.0,Male,Korean,Hotel,7000,Flight,3500
+356,"Buenos Aires, Argentina",2024-06-16,2024-06-24,7.0,Kari Holder,28.0,Female,Argentinian,Hostel,4000,Flight,2000
+357,"Cape Town, South Africa",2020-06-08,2020-06-20,3.0,Stephen Perez,30.0,Male,South African,Hotel,5000,Subway,2500
+358,"Mexico City, Mexico",2023-02-07,2023-02-23,8.0,Christine Reeves,32.0,Female,Mexican,Airbnb,6000,Flight,3000
+359,"Istanbul, Turkey",2020-12-01,2020-12-20,8.0,William Kelley,30.0,Male,Turkish,Hotel,7000,Flight,3500
+360,"Vienna, Austria",2024-06-10,2024-06-24,9.0,Lynn Rodriguez,35.0,Female,Austrian,Hostel,4000,Bus,2000
+361,"Singapore, Singapore",2020-01-14,2020-01-20,9.0,Jonathan Pollard,28.0,Male,Singaporean,Hotel,5000,Plane,2500
+362,"Zurich, Switzerland",2023-05-27,2023-06-23,5.0,Adriana Brandt,30.0,Female,Swiss,Airbnb,6000,Plane,3000
+363,"Sydney, Australia",2023-01-16,2023-01-23,5.0,Julie Wagner,35.0,Female,Australian,Hotel,7000,Plane,3500
+364,"Tokyo, Japan",2023-01-09,2023-01-23,3.0,Clayton Carson,28.0,Male,Japanese,Hostel,4000,Train,2000
+365,"Paris, France",2022-06-18,2022-06-22,4.0,Danielle Carson,30.0,Female,French,Hotel,5000,Subway,2500
+366,"New York City, USA",2022-11-06,2022-11-22,3.0,Charles Wang,32.0,Male,American,Airbnb,6000,Car,3000
+367,"London, UK",2024-06-17,2024-06-24,6.0,Kathryn Garcia,35.0,Female,British,Hotel,7000,Subway,3500
+368,"Rome, Italy",2024-04-19,2024-04-24,4.0,Frank Lewis,28.0,Male,Italian,Hostel,4000,Plane,2000
+369,"Bangkok, Thailand",2022-07-07,2022-07-22,7.0,Erin Poole,30.0,Female,Vietnamese,Hotel,5000,Bus,2500
+370,"Barcelona, Spain",2021-12-11,2021-12-21,9.0,Travis Kim,32.0,Male,Spanish,Airbnb,6000,Plane,3000
+371,"Dubai, UAE",2022-03-01,2022-03-22,4.0,Amanda Ferguson,35.0,Female,Emirati,Hotel,7000,Car,3500
+372,"Berlin, Germany",2024-09-16,2024-09-24,3.0,Robert Santos,28.0,Male,German,Hostel,4000,Plane,2000
+373,"Lisbon, Portugal",2022-10-30,2022-11-22,9.0,John Ayers,30.0,Male,Portuguese,Hotel,5000,Train,2500
+374,"Moscow, Russia",2022-07-15,2022-07-22,4.0,Brittany Hansen,32.0,Female,Russian,Airbnb,6000,Subway,3000
+375,"Seoul, South Korea",2022-02-10,2022-02-22,7.0,Alexis Rocha,35.0,Male,Korean,Hotel,7000,Plane,3500
+376,"Buenos Aires, Argentina",2020-11-02,2020-11-20,8.0,Bridget Blackwell,28.0,Female,Argentinian,Hostel,4000,Car,2000
+377,"Cape Town, South Africa",2022-06-24,2022-07-22,9.0,Daniel Adams,30.0,Male,South African,Hotel,5000,Train,2500
+378,"Mexico City, Mexico",2022-07-12,2022-07-22,6.0,Angela Kelly,32.0,Female,Mexican,Airbnb,6000,Flight,3000
+379,"Istanbul, Turkey",2022-03-12,2022-03-22,9.0,Joel Hammond,30.0,Male,Turkish,Hotel,7000,Car,3500
+380,"Vienna, Austria",2022-07-26,2022-08-22,8.0,Nancy Holmes,35.0,Female,Austrian,Hostel,4000,Plane,2000
+381,"Singapore, Singapore",2021-01-31,2021-02-21,6.0,Anthony Martin,28.0,Male,Singaporean,Hotel,5000,Plane,2500
+382,"Zurich, Switzerland",2023-05-29,2023-06-23,9.0,Dawn Brooks,30.0,Female,Swiss,Airbnb,6000,Plane,3000
+383,"Sydney, Australia",2022-12-16,2022-12-22,5.0,Joanne Swanson,35.0,Female,Australian,Hotel,7000,Train,3500
+384,"Tokyo, Japan",2020-12-09,2020-12-20,5.0,Walter Leonard,28.0,Male,Japanese,Hostel,4000,Train,2000
+385,"Paris, France",2023-07-17,2023-07-23,8.0,Alyssa Hall,30.0,Female,French,Hotel,5000,Plane,2500
+386,"New York City, USA",2020-05-11,2020-05-20,3.0,Taylor Smith,32.0,Male,American,Airbnb,6000,Flight,3000
+387,"London, UK",2023-12-13,2023-12-23,6.0,Mary Mccoy,35.0,Female,British,Hotel,7000,Flight,3500
+388,"Rome, Italy",2024-05-27,2024-06-24,6.0,Jeffery Miller,28.0,Male,Italian,Hostel,4000,Train,2000
+389,"Bangkok, Thailand",2021-01-23,2021-01-21,4.0,Elizabeth Lee,30.0,Female,Vietnamese,Hotel,5000,Train,2500
+390,"Barcelona, Spain",2020-10-16,2020-10-20,5.0,Ronald Scott,32.0,Male,Spanish,Airbnb,6000,Flight,3000
+391,"Dubai, UAE",2023-12-11,2023-12-23,9.0,Amy Fischer,35.0,Female,Emirati,Hotel,7000,Flight,3500
+392,"Berlin, Germany",2021-02-22,2021-02-21,5.0,Bradley Taylor,28.0,Male,German,Hostel,4000,Flight,2000
+393,"Lisbon, Portugal",2020-05-31,2020-06-20,6.0,Kelly Harrell,30.0,Male,Portuguese,Hotel,5000,Bus,2500
+394,"Moscow, Russia",2020-06-20,2020-06-20,8.0,Sandra Reese,32.0,Female,Russian,Airbnb,6000,Bus,3000
+395,"Seoul, South Korea",2020-05-03,2020-05-20,4.0,Timothy Wallace,35.0,Male,Korean,Hotel,7000,Subway,3500
+396,"Buenos Aires, Argentina",2021-05-13,2021-05-21,7.0,Lindsay Hester,28.0,Female,Argentinian,Hostel,4000,Train,2000
+397,"Cape Town, South Africa",2021-09-06,2021-09-21,6.0,John Ochoa,30.0,Male,South African,Hotel,5000,Train,2500
+398,"Mexico City, Mexico",2020-11-18,2020-11-20,6.0,Brittany Meadows,32.0,Female,Mexican,Airbnb,6000,Car,3000
+399,"Istanbul, Turkey",2021-06-06,2021-06-21,8.0,Jamie York,30.0,Male,Turkish,Hotel,7000,Bus,3500
+400,"Vienna, Austria",2023-01-28,2023-02-23,4.0,Laura Miller,35.0,Female,Austrian,Hostel,4000,Bus,2000
+401,"Singapore, Singapore",2020-01-30,2020-02-20,9.0,Lawrence Vazquez,28.0,Male,Singaporean,Hotel,5000,Subway,2500
+402,"Zurich, Switzerland",2023-09-29,2023-10-23,4.0,Angela Golden,30.0,Female,Swiss,Airbnb,6000,Flight,3000
+403,"Sydney, Australia",2021-08-18,2021-08-21,5.0,Michele Martin,35.0,Female,Australian,Hotel,7000,Train,3500
+404,"Tokyo, Japan",2023-02-02,2023-02-23,7.0,Allen Goodman,28.0,Male,Japanese,Hostel,4000,Train,2000
+405,"Paris, France",2022-07-14,2022-07-22,6.0,Kara Garrett,30.0,Female,French,Hotel,5000,Bus,2500
+406,"New York City, USA",2021-10-10,2021-10-21,9.0,Richard Gray,32.0,Male,American,Airbnb,6000,Train,3000
+407,"London, UK",2022-02-17,2022-02-22,8.0,Paula Rose,35.0,Female,British,Hotel,7000,Train,3500
+408,"Rome, Italy",2023-03-13,2023-03-23,9.0,Jose Anderson,28.0,Male,Italian,Hostel,4000,Subway,2000
+409,"Bangkok, Thailand",2024-10-03,2024-10-24,6.0,Heather Kelly,30.0,Female,Vietnamese,Hotel,5000,Bus,2500
+410,"Barcelona, Spain",2022-05-23,2022-05-22,7.0,Gary Cuevas,32.0,Male,Spanish,Airbnb,6000,Train,3000
+411,"Dubai, UAE",2022-09-27,2022-10-22,7.0,Jacqueline Wilson,35.0,Female,Emirati,Hotel,7000,Plane,3500
+412,"Berlin, Germany",2022-09-16,2022-09-22,9.0,Roy Smith,28.0,Male,German,Hostel,4000,Car,2000
+413,"Lisbon, Portugal",2022-06-02,2022-06-22,8.0,William Mueller,30.0,Male,Portuguese,Hotel,5000,Flight,2500
+414,"Moscow, Russia",2023-01-16,2023-01-23,3.0,Maria Aguilar,32.0,Female,Russian,Airbnb,6000,Flight,3000
+415,"Seoul, South Korea",2023-05-09,2023-05-23,3.0,Dennis Smith,35.0,Male,Korean,Hotel,7000,Car,3500
+416,"Buenos Aires, Argentina",2023-03-29,2023-04-23,4.0,Lisa Hines,28.0,Female,Argentinian,Hostel,4000,Plane,2000
+417,"Cape Town, South Africa",2022-11-05,2022-11-22,5.0,John Smith,30.0,Male,South African,Hotel,5000,Plane,2500
+418,"Mexico City, Mexico",2023-09-01,2023-09-23,8.0,Wanda Ochoa,32.0,Female,Mexican,Airbnb,6000,Train,3000
+419,"Istanbul, Turkey",2024-04-12,2024-04-24,3.0,Julian Lamb,30.0,Male,Turkish,Hotel,7000,Flight,3500
+420,"Vienna, Austria",2021-06-09,2021-06-21,6.0,Betty Rodriguez,35.0,Female,Austrian,Hostel,4000,Bus,2000
+421,"Singapore, Singapore",2024-10-23,2024-10-24,5.0,Aaron Welch,28.0,Male,Singaporean,Hotel,5000,Car,2500
+422,"Zurich, Switzerland",2023-01-27,2023-02-23,7.0,Miranda Herring,30.0,Female,Swiss,Airbnb,6000,Bus,3000
+423,"Sydney, Australia",2022-11-18,2022-11-22,6.0,Erica Smith,35.0,Female,Australian,Hotel,7000,Flight,3500
+424,"Tokyo, Japan",2022-04-02,2022-04-22,3.0,Jason Spencer,28.0,Male,Japanese,Hostel,4000,Car,2000
+425,"Paris, France",2021-02-20,2021-03-21,9.0,Melissa Rogers,30.0,Female,French,Hotel,5000,Train,2500
+426,"New York City, USA",2020-07-28,2020-07-20,3.0,Roy Kennedy,32.0,Male,American,Airbnb,6000,Car,3000
+427,"London, UK",2021-07-01,2021-07-21,8.0,Melanie Aguilar,35.0,Female,British,Hotel,7000,Subway,3500
+428,"Rome, Italy",2022-06-30,2022-07-22,5.0,Michael Bean,28.0,Male,Italian,Hostel,4000,Subway,2000
+429,"Bangkok, Thailand",2021-10-06,2021-10-21,6.0,April Davenport,30.0,Female,Vietnamese,Hotel,5000,Plane,2500
+430,"Barcelona, Spain",2022-06-03,2022-06-22,9.0,Rickey Powell,32.0,Male,Spanish,Airbnb,6000,Flight,3000
+431,"Dubai, UAE",2021-12-05,2021-12-21,6.0,Jill Stephens,35.0,Female,Emirati,Hotel,7000,Subway,3500
+432,"Berlin, Germany",2023-08-22,2023-08-23,9.0,Ryan Jacobson,28.0,Male,German,Hostel,4000,Flight,2000
+433,"Lisbon, Portugal",2020-09-14,2020-09-20,5.0,Steven Brooks,30.0,Male,Portuguese,Hotel,5000,Train,2500
+434,"Moscow, Russia",2024-05-17,2024-05-24,9.0,Heather Rodriguez,32.0,Female,Russian,Airbnb,6000,Plane,3000
+435,"Seoul, South Korea",2020-03-07,2020-03-20,6.0,Charles Moore,35.0,Male,Korean,Hotel,7000,Plane,3500
+436,"Buenos Aires, Argentina",2023-06-11,2023-06-23,4.0,Jennifer Turner,28.0,Female,Argentinian,Hostel,4000,Subway,2000
+437,"Cape Town, South Africa",2024-01-10,2024-01-24,6.0,James Morgan,30.0,Male,South African,Hotel,5000,Flight,2500
+438,"Mexico City, Mexico",2024-06-02,2024-06-24,6.0,Christine Day,32.0,Female,Mexican,Airbnb,6000,Plane,3000
+439,"Istanbul, Turkey",2020-11-11,2020-11-20,9.0,Terry Robbins,30.0,Male,Turkish,Hotel,7000,Plane,3500
+440,"Vienna, Austria",2023-05-14,2023-05-23,5.0,Jacqueline Robinson,35.0,Female,Austrian,Hostel,4000,Plane,2000
+441,"Singapore, Singapore",2023-10-27,2023-11-23,9.0,Anthony Peterson,28.0,Male,Singaporean,Hotel,5000,Train,2500
+442,"Zurich, Switzerland",2021-08-18,2021-08-21,5.0,Jessica Morris,30.0,Female,Swiss,Airbnb,6000,Subway,3000
+443,"Sydney, Australia",2020-12-10,2020-12-20,7.0,Karina Ibarra,35.0,Female,Australian,Hotel,7000,Subway,3500
+444,"Tokyo, Japan",2022-09-08,2022-09-22,3.0,David Welch,28.0,Male,Japanese,Hostel,4000,Bus,2000
+445,"Paris, France",2023-03-17,2023-03-23,9.0,Lauren Fisher,30.0,Female,French,Hotel,5000,Bus,2500
+446,"New York City, USA",2022-03-15,2022-03-22,5.0,William Holder,32.0,Male,American,Airbnb,6000,Subway,3000
+447,"London, UK",2021-07-08,2021-07-21,9.0,Theresa Porter,35.0,Female,British,Hotel,7000,Bus,3500
+448,"Rome, Italy",2021-03-27,2021-04-21,5.0,Aaron Larson,28.0,Male,Italian,Hostel,4000,Train,2000
+449,"Bangkok, Thailand",2023-02-01,2023-02-23,9.0,Christine Rogers,30.0,Female,Vietnamese,Hotel,5000,Subway,2500
+450,"Barcelona, Spain",2024-10-23,2024-10-24,4.0,James Wilson,32.0,Male,Spanish,Airbnb,6000,Train,3000
+451,"Dubai, UAE",2021-09-16,2021-09-21,9.0,Grace Carter,35.0,Female,Emirati,Hotel,7000,Train,3500
+452,"Berlin, Germany",2023-02-20,2023-03-23,9.0,David Pham,28.0,Male,German,Hostel,4000,Subway,2000
+453,"Lisbon, Portugal",2023-08-03,2023-08-23,6.0,David Murray,30.0,Male,Portuguese,Hotel,5000,Flight,2500
+454,"Moscow, Russia",2020-03-04,2020-03-20,9.0,Misty Vaughn,32.0,Female,Russian,Airbnb,6000,Subway,3000
+455,"Seoul, South Korea",2022-10-03,2022-10-22,3.0,Paul Smith,35.0,Male,Korean,Hotel,7000,Plane,3500
+456,"Buenos Aires, Argentina",2024-02-25,2024-03-24,7.0,Shannon Hudson,28.0,Female,Argentinian,Hostel,4000,Train,2000
+457,"Cape Town, South Africa",2024-05-17,2024-05-24,8.0,David Cooley,30.0,Male,South African,Hotel,5000,Subway,2500
+458,"Mexico City, Mexico",2022-08-23,2022-08-22,3.0,Kylie Thomas,32.0,Female,Mexican,Airbnb,6000,Subway,3000
+459,"Istanbul, Turkey",2022-01-28,2022-01-22,3.0,Kevin Hampton,30.0,Male,Turkish,Hotel,7000,Car,3500
+460,"Vienna, Austria",2022-06-12,2022-06-22,8.0,Lynn Scott,35.0,Female,Austrian,Hostel,4000,Bus,2000
+461,"Singapore, Singapore",2022-11-12,2022-11-22,8.0,Brian Morse,28.0,Male,Singaporean,Hotel,5000,Subway,2500
+462,"Zurich, Switzerland",2021-07-22,2021-07-21,4.0,Kristen Harris,30.0,Female,Swiss,Airbnb,6000,Flight,3000
+463,"Sydney, Australia",2021-11-06,2021-11-21,9.0,Amy Andrews,35.0,Female,Australian,Hotel,7000,Plane,3500
+464,"Tokyo, Japan",2022-03-28,2022-04-22,6.0,Robert Rasmussen,28.0,Male,Japanese,Hostel,4000,Car,2000
+465,"Paris, France",2024-08-29,2024-09-24,6.0,Hailey Horne,30.0,Female,French,Hotel,5000,Train,2500
+466,"New York City, USA",2022-09-05,2022-09-22,9.0,Michael Mooney,32.0,Male,American,Airbnb,6000,Subway,3000
+467,"London, UK",2023-09-22,2023-09-23,8.0,Sheri Salazar,35.0,Female,British,Hotel,7000,Bus,3500
+468,"Rome, Italy",2020-11-01,2020-11-20,7.0,Donald Grant,28.0,Male,Italian,Hostel,4000,Plane,2000
+469,"Bangkok, Thailand",2024-06-02,2024-06-24,6.0,Erika Boyd,30.0,Female,Vietnamese,Hotel,5000,Subway,2500
+470,"Barcelona, Spain",2021-05-20,2021-05-21,9.0,Levi Graham,32.0,Male,Spanish,Airbnb,6000,Car,3000
+471,"Dubai, UAE",2020-12-30,2021-01-21,4.0,Ashley Black,35.0,Female,Emirati,Hotel,7000,Flight,3500
+472,"Berlin, Germany",2022-05-19,2022-05-22,9.0,Zachary Harris,28.0,Male,German,Hostel,4000,Bus,2000
+473,"Lisbon, Portugal",2024-08-06,2024-08-24,4.0,Richard Fields,30.0,Male,Portuguese,Hotel,5000,Train,2500
+474,"Moscow, Russia",2021-05-05,2021-05-21,3.0,Melissa Franco,32.0,Female,Russian,Airbnb,6000,Flight,3000
+475,"Seoul, South Korea",2020-02-28,2020-03-20,6.0,Drew Phillips,35.0,Male,Korean,Hotel,7000,Train,3500
+476,"Buenos Aires, Argentina",2024-01-31,2024-02-24,6.0,Kelly York,28.0,Female,Argentinian,Hostel,4000,Subway,2000
+477,"Cape Town, South Africa",2020-11-18,2020-11-20,8.0,James Jones,30.0,Male,South African,Hotel,5000,Plane,2500
+478,"Mexico City, Mexico",2021-06-07,2021-06-21,8.0,Crystal Duke,32.0,Female,Mexican,Airbnb,6000,Subway,3000
+479,"Istanbul, Turkey",2020-02-15,2020-02-20,5.0,Michael Hunt,30.0,Male,Turkish,Hotel,7000,Bus,3500
+480,"Vienna, Austria",2023-04-25,2023-04-23,3.0,Tina Cole,35.0,Female,Austrian,Hostel,4000,Plane,2000
+481,"Singapore, Singapore",2021-03-27,2021-04-21,9.0,Stephen Pineda,28.0,Male,Singaporean,Hotel,5000,Car,2500
+482,"Zurich, Switzerland",2024-09-13,2024-09-24,6.0,Dawn Dunn,30.0,Female,Swiss,Airbnb,6000,Subway,3000
+483,"Sydney, Australia",2023-01-23,2023-01-23,7.0,Brooke Morgan,35.0,Female,Australian,Hotel,7000,Plane,3500
+484,"Tokyo, Japan",2022-09-13,2022-09-22,6.0,Travis Davis,28.0,Male,Japanese,Hostel,4000,Flight,2000
+485,"Paris, France",2022-08-08,2022-08-22,8.0,Jenna Wu,30.0,Female,French,Hotel,5000,Plane,2500
+486,"New York City, USA",2024-03-01,2024-03-24,6.0,Samuel Fleming,32.0,Male,American,Airbnb,6000,Plane,3000
+487,"London, UK",2022-02-26,2022-03-22,4.0,Samantha Johnson,35.0,Female,British,Hotel,7000,Car,3500
+488,"Rome, Italy",2020-06-23,2020-07-20,8.0,Todd Cisneros,28.0,Male,Italian,Hostel,4000,Plane,2000
+489,"Bangkok, Thailand",2022-03-27,2022-04-22,6.0,Christie Arellano,30.0,Female,Vietnamese,Hotel,5000,Flight,2500
+490,"Barcelona, Spain",2021-04-23,2021-04-21,7.0,Brian Montgomery,32.0,Male,Spanish,Airbnb,6000,Bus,3000
+491,"Dubai, UAE",2021-05-11,2021-05-21,8.0,Melissa Silva,35.0,Female,Emirati,Hotel,7000,Car,3500
+492,"Berlin, Germany",2022-12-29,2023-01-23,5.0,Robert Spencer,28.0,Male,German,Hostel,4000,Plane,2000
+493,"Lisbon, Portugal",2023-10-14,2023-10-23,7.0,Jeffrey Maldonado,30.0,Male,Portuguese,Hotel,5000,Train,2500
+494,"Moscow, Russia",2021-03-27,2021-04-21,7.0,Lindsay Parker,32.0,Female,Russian,Airbnb,6000,Car,3000
+495,"Seoul, South Korea",2020-03-16,2020-03-20,3.0,James Blackwell,35.0,Male,Korean,Hotel,7000,Car,3500
+496,"Buenos Aires, Argentina",2022-03-18,2022-03-22,5.0,Sarah Smith,28.0,Female,Argentinian,Hostel,4000,Car,2000
+497,"Cape Town, South Africa",2021-06-27,2021-07-21,4.0,Thomas Garcia,30.0,Male,South African,Hotel,5000,Train,2500
+498,"Mexico City, Mexico",2021-02-17,2021-02-21,6.0,Melissa Nelson,32.0,Female,Mexican,Airbnb,6000,Train,3000
+499,"Istanbul, Turkey",2021-03-17,2021-03-21,5.0,Richard Mathis,30.0,Male,Turkish,Hotel,7000,Plane,3500
+500,"Vienna, Austria",2024-09-10,2024-09-24,9.0,Kelly Martin,35.0,Female,Austrian,Hostel,4000,Flight,2000
+501,"Singapore, Singapore",2023-08-29,2023-09-23,3.0,Sean Everett,28.0,Male,Singaporean,Hotel,5000,Bus,2500
+502,"Zurich, Switzerland",2023-09-20,2023-09-23,9.0,Krystal Oliver,30.0,Female,Swiss,Airbnb,6000,Bus,3000
+503,"Sydney, Australia",2021-02-01,2021-02-21,3.0,Debbie Cox,35.0,Female,Australian,Hotel,7000,Car,3500
+504,"Tokyo, Japan",2023-02-28,2023-03-23,8.0,Patrick Gonzalez,28.0,Male,Japanese,Hostel,4000,Bus,2000
+505,"Paris, France",2022-12-28,2023-01-23,6.0,Melody Morales,30.0,Female,French,Hotel,5000,Plane,2500
+506,"New York City, USA",2024-06-03,2024-06-24,5.0,Christopher Lopez,32.0,Male,American,Airbnb,6000,Plane,3000
+507,"London324,""Seoul, South Korea",2021-11-26,2021-12-21,8.0,Jason Sanchez,35.0,Male,Korean,Hotel,7000,Flight,3500
+508,"Buenos Aires, Argentina",2024-10-24,2024-10-24,6.0,Ashley Johnson,28.0,Female,Argentinian,Hostel,4000,Train,2000
+509,"Cape Town, South Africa",2023-09-07,2023-09-23,8.0,Jeremy Marshall,30.0,Male,South African,Hotel,5000,Bus,2500
+510,"Mexico City, Mexico",2024-05-17,2024-05-24,5.0,Tamara Simpson,32.0,Female,Mexican,Airbnb,6000,Train,3000
+511,"Istanbul, Turkey",2020-11-25,2020-12-20,7.0,William Larson,30.0,Male,Turkish,Hotel,7000,Subway,3500
+512,"Vienna, Austria",2020-10-14,2020-10-20,7.0,Valerie Cannon,35.0,Female,Austrian,Hostel,4000,Subway,2000
+513,"Singapore, Singapore",2021-02-24,2021-02-21,3.0,Jason Gibson,28.0,Male,Singaporean,Hotel,5000,Subway,2500
+514,"Zurich, Switzerland",2023-08-19,2023-08-23,9.0,Debra Hensley,30.0,Female,Swiss,Airbnb,6000,Car,3000
+515,"Sydney, Australia",2023-09-14,2023-09-23,7.0,Sara Hoffman,35.0,Female,Australian,Hotel,7000,Plane,3500
+516,"Tokyo, Japan",2024-02-18,2024-02-24,4.0,Stephen Weaver,28.0,Male,Japanese,Hostel,4000,Subway,2000
+517,"Paris, France",2024-07-04,2024-07-24,9.0,Angela Williams,30.0,Female,French,Hotel,5000,Car,2500
+518,"New York City, USA",2024-08-09,2024-08-24,8.0,Joseph Reynolds,32.0,Male,American,Airbnb,6000,Car,3000
+519,"London, UK",2022-08-14,2022-08-22,6.0,Michele Bean,35.0,Female,British,Hotel,7000,Subway,3500
+520,"Rome, Italy",2021-11-08,2021-11-21,9.0,Jason Shah,28.0,Male,Italian,Hostel,4000,Bus,2000
+521,"Bangkok, Thailand",2024-06-12,2024-06-24,5.0,Stephanie Adams,30.0,Female,Vietnamese,Hotel,5000,Bus,2500
+522,"Barcelona, Spain",2021-04-27,2021-05-21,9.0,Larry Hunter,32.0,Male,Spanish,Airbnb,6000,Train,3000
+523,"Dubai, UAE",2022-08-04,2022-08-22,7.0,Cynthia Barron,35.0,Female,Emirati,Hotel,7000,Bus,3500
+524,"Berlin, Germany",2021-01-08,2021-01-21,4.0,Donald Waters,28.0,Male,German,Hostel,4000,Train,2000
+525,"Lisbon, Portugal",2022-11-28,2022-12-22,7.0,Thomas Johnson,30.0,Male,Portuguese,Hotel,5000,Subway,2500
+526,"Moscow, Russia",2024-09-26,2024-10-24,7.0,Natalie Guzman,32.0,Female,Russian,Airbnb,6000,Flight,3000
+527,"Seoul, South Korea",2024-04-26,2024-05-24,9.0,Thomas Moyer,35.0,Male,Korean,Hotel,7000,Car,3500
+528,"Buenos Aires, Argentina",2023-10-14,2023-10-23,6.0,Monica Taylor,28.0,Female,Argentinian,Hostel,4000,Flight,2000
+529,"Cape Town, South Africa",2022-03-15,2022-03-22,3.0,William Tran,30.0,Male,South African,Hotel,5000,Bus,2500
+530,"Mexico City, Mexico",2022-03-05,2022-03-22,9.0,Kristin Duarte,32.0,Female,Mexican,Airbnb,6000,Plane,3000
+531,"Istanbul, Turkey",2023-06-02,2023-06-23,3.0,Brandon Hardy,30.0,Male,Turkish,Hotel,7000,Car,3500
+532,"Vienna, Austria",2023-12-24,2023-12-23,3.0,Jeanne Bell,35.0,Female,Austrian,Hostel,4000,Train,2000
+533,"Singapore, Singapore",2023-11-01,2023-11-23,4.0,Travis Stewart,28.0,Male,Singaporean,Hotel,5000,Plane,2500
+534,"Zurich, Switzerland",2020-11-05,2020-11-20,3.0,Teresa Hardin,30.0,Female,Swiss,Airbnb,6000,Bus,3000
+535,"Sydney, Australia",2023-07-16,2023-07-23,8.0,Gail Johnson,35.0,Female,Australian,Hotel,7000,Flight,3500
+536,"Tokyo, Japan",2024-01-12,2024-01-24,9.0,James Cervantes,28.0,Male,Japanese,Hostel,4000,Flight,2000
+537,"Paris, France",2020-10-29,2020-11-20,4.0,Alexa Wang,30.0,Female,French,Hotel,5000,Subway,2500
+538,"New York City, USA",2022-08-12,2022-08-22,6.0,David Nunez,32.0,Male,American,Airbnb,6000,Bus,3000
+539,"London, UK",2023-11-29,2023-12-23,8.0,Jennifer Green,35.0,Female,British,Hotel,7000,Plane,3500
+540,"Rome, Italy",2021-01-13,2021-01-21,8.0,Robert Jones,28.0,Male,Italian,Hostel,4000,Subway,2000
+541,"Bangkok, Thailand",2021-06-21,2021-06-21,7.0,Jennifer Floyd,30.0,Female,Vietnamese,Hotel,5000,Bus,2500
+542,"Barcelona, Spain",2021-08-31,2021-09-21,9.0,Dennis Miranda,32.0,Male,Spanish,Airbnb,6000,Train,3000
+543,"Dubai, UAE",2021-07-16,2021-07-21,3.0,Mary Webster,35.0,Female,Emirati,Hotel,7000,Subway,3500
+544,"Berlin, Germany",2020-12-28,2021-01-21,9.0,Ronald Shepherd,28.0,Male,German,Hostel,4000,Train,2000
+545,"Lisbon, Portugal",2020-06-09,2020-06-20,3.0,Brian Gillespie,30.0,Male,Portuguese,Hotel,5000,Subway,2500
+546,"Moscow, Russia",2023-02-23,2023-02-23,3.0,Dana Oconnell,32.0,Female,Russian,Airbnb,6000,Subway,3000
+547,"Seoul, South Korea",2024-05-21,2024-05-24,9.0,Roy Nixon,35.0,Male,Korean,Hotel,7000,Car,3500
+548,"Buenos Aires, Argentina",2022-05-07,2022-05-22,6.0,Sophia Robertson,28.0,Female,Argentinian,Hostel,4000,Bus,2000
+549,"Cape Town, South Africa",2021-11-03,2021-11-21,3.0,Robert Weiss,30.0,Male,South African,Hotel,5000,Flight,2500
+550,"Mexico City, Mexico",2021-03-17,2021-03-21,6.0,Tammy Phillips,32.0,Female,Mexican,Airbnb,6000,Subway,3000
+551,"Istanbul, Turkey",2022-05-11,2022-05-22,3.0,John Ramos,30.0,Male,Turkish,Hotel,7000,Bus,3500
+552,"Vienna, Austria",2020-08-31,2020-09-20,5.0,Anna Bailey,35.0,Female,Austrian,Hostel,4000,Car,2000
+553,"Singapore, Singapore",2022-11-24,2022-11-22,5.0,Andrew Hawkins,28.0,Male,Singaporean,Hotel,5000,Train,2500
+554,"Zurich, Switzerland",2022-07-16,2022-07-22,4.0,Erin Lowe,30.0,Female,Swiss,Airbnb,6000,Plane,3000
+555,"Sydney, Australia",2021-11-01,2021-11-21,6.0,Sarah Meadows,35.0,Female,Australian,Hotel,7000,Bus,3500
+556,"Tokyo, Japan",2024-06-25,2024-06-24,3.0,Donald Hubbard,28.0,Male,Japanese,Hostel,4000,Car,2000
+557,"Paris, France",2024-08-22,2024-08-24,9.0,Victoria Jones,30.0,Female,French,Hotel,5000,Flight,2500
+558,"New York City, USA",2023-06-04,2023-06-23,4.0,Thomas Smith,32.0,Male,American,Airbnb,6000,Subway,3000
+559,"London, UK",2022-08-12,2022-08-22,4.0,Sarah Randall,35.0,Female,British,Hotel,7000,Flight,3500
+560,"Rome, Italy",2023-05-07,2023-05-23,4.0,Matthew Quinn,28.0,Male,Italian,Hostel,4000,Subway,2000
+561,"Bangkok, Thailand",2022-03-27,2022-04-22,7.0,Melissa Jackson,30.0,Female,Vietnamese,Hotel,5000,Car,2500
+562,"Barcelona, Spain",2021-06-20,2021-06-21,4.0,Michael Reilly,32.0,Male,Spanish,Airbnb,6000,Flight,3000
+563,"Dubai, UAE",2020-11-07,2020-11-20,6.0,Emily Hernandez,35.0,Female,Emirati,Hotel,7000,Plane,3500
+564,"Berlin, Germany",2022-06-09,2022-06-22,9.0,Travis Yang,28.0,Male,German,Hostel,4000,Subway,2000
+565,"Lisbon, Portugal",2021-09-22,2021-09-21,5.0,Paul Luna,30.0,Male,Portuguese,Hotel,5000,Train,2500
+566,"Moscow, Russia",2022-09-13,2022-09-22,7.0,Monica Mcfarland,32.0,Female,Russian,Airbnb,6000,Bus,3000
+567,"Seoul, South Korea",2023-09-26,2023-10-23,7.0,Gregory Johnson,35.0,Male,Korean,Hotel,7000,Flight,3500
+568,"Buenos Aires, Argentina",2023-05-19,2023-05-23,7.0,Valerie Anthony,28.0,Female,Argentinian,Hostel,4000,Bus,2000
+569,"Cape Town, South Africa",2023-01-16,2023-01-23,6.0,Michael Rodriguez,30.0,Male,South African,Hotel,5000,Car,2500
+570,"Mexico City, Mexico",2024-03-25,2024-04-24,7.0,Jessica Jimenez,32.0,Female,Mexican,Airbnb,6000,Subway,3000
+571,"Istanbul, Turkey",2022-05-04,2022-05-22,9.0,Bryan Casey,30.0,Male,Turkish,Hotel,7000,Subway,3500
+572,"Vienna, Austria",2024-06-26,2024-07-24,8.0,Anne Conley,35.0,Female,Austrian,Hostel,4000,Subway,2000
+573,"Singapore, Singapore",2020-02-11,2020-02-20,3.0,Ricky Hall,28.0,Male,Singaporean,Hotel,5000,Bus,2500
+574,"Zurich, Switzerland",2022-08-16,2022-08-22,5.0,Natalie Adams,30.0,Female,Swiss,Airbnb,6000,Subway,3000
+575,"Sydney, Australia",2021-09-03,2021-09-21,6.0,Susan Smith,35.0,Female,Australian,Hotel,7000,Train,3500
+576,"Tokyo, Japan",2023-11-17,2023-11-23,9.0,Adam Mills,28.0,Male,Japanese,Hostel,4000,Car,2000
+577,"Paris, France",2023-09-16,2023-09-23,9.0,Casey Wang,30.0,Female,French,Hotel,5000,Plane,2500
+578,"New York City, USA",2021-10-04,2021-10-21,8.0,Anthony Parker,32.0,Male,American,Airbnb,6000,Plane,3000
+579,"London, UK",2020-02-11,2020-02-20,7.0,Courtney Durham,35.0,Female,British,Hotel,7000,Car,3500
+580,"Rome, Italy",2020-05-19,2020-05-20,6.0,Michael Coleman,28.0,Male,Italian,Hostel,4000,Train,2000
+581,"Bangkok, Thailand",2022-07-15,2022-07-22,4.0,Anna Montgomery,30.0,Female,Vietnamese,Hotel,5000,Car,2500
+582,"Barcelona, Spain",2023-10-19,2023-10-23,3.0,David Wade,32.0,Male,Spanish,Airbnb,6000,Bus,3000
+583,"Dubai, UAE",2022-10-22,2022-10-22,6.0,Vanessa Cook,35.0,Female,Emirati,Hotel,7000,Flight,3500
+584,"Berlin, Germany",2022-10-06,2022-10-22,6.0,David Miles,28.0,Male,German,Hostel,4000,Car,2000
+585,"Lisbon, Portugal",2023-07-17,2023-07-23,5.0,Jared Cannon,30.0,Male,Portuguese,Hotel,5000,Car,2500
+586,"Moscow, Russia",2021-08-13,2021-08-21,3.0,Carrie Lowe,32.0,Female,Russian,Airbnb,6000,Subway,3000
+587,"Seoul, South Korea",2022-03-18,2022-03-22,6.0,Alec Rice,35.0,Male,Korean,Hotel,7000,Car,3500
+588,"Buenos Aires, Argentina",2020-01-20,2020-01-20,5.0,Kelly Morris,28.0,Female,Argentinian,Hostel,4000,Car,2000
+589,"Cape Town, South Africa",2023-09-21,2023-09-23,3.0,John Sampson,30.0,Male,South African,Hotel,5000,Flight,2500
+590,"Mexico City, Mexico",2022-04-23,2022-04-22,5.0,Christina Hughes,32.0,Female,Mexican,Airbnb,6000,Subway,3000
+591,"Istanbul, Turkey",2023-09-07,2023-09-23,7.0,Robert Stein,30.0,Male,Turkish,Hotel,7000,Bus,3500
+592,"Vienna, Austria",2024-09-16,2024-09-24,7.0,Janet Phillips,35.0,Female,Austrian,Hostel,4000,Bus,2000
+593,"Singapore, Singapore",2023-10-22,2023-10-23,4.0,Brian Lopez,28.0,Male,Singaporean,Hotel,5000,Subway,2500
+594,"Zurich, Switzerland",2020-09-13,2020-09-20,3.0,Judith Andrews,30.0,Female,Swiss,Airbnb,6000,Plane,3000
+595,"Sydney, Australia",2020-11-13,2020-11-20,4.0,Cassandra Flowers,35.0,Female,Australian,Hotel,7000,Train,3500
+596,"Tokyo, Japan",2021-01-13,2021-01-21,5.0,Hunter Day,28.0,Male,Japanese,Hostel,4000,Flight,2000
+597,"Paris, France",2021-06-01,2021-06-21,6.0,Jill Leblanc,30.0,Female,French,Hotel,5000,Bus,2500
+598,"New York City, USA",2021-01-16,2021-01-21,5.0,Carlos Dudley,32.0,Male,American,Airbnb,6000,Train,3000
+599,"London, UK",2022-11-17,2022-11-22,9.0,Sharon Zuniga,35.0,Female,British,Hotel,7000,Plane,3500
+600,"Rome, Italy",2020-01-02,2020-01-20,9.0,Nathaniel Leonard,28.0,Male,Italian,Hostel,4000,Flight,2000
+601,"Bangkok, Thailand",2021-08-12,2021-08-21,6.0,Melissa Wyatt,30.0,Female,Vietnamese,Hotel,5000,Train,2500
+602,"Barcelona, Spain",2022-06-02,2022-06-22,7.0,Richard Jacobs,32.0,Male,Spanish,Airbnb,6000,Subway,3000
+603,"Dubai, UAE",2022-01-04,2022-01-22,4.0,Sara Holland,35.0,Female,Emirati,Hotel,7000,Flight,3500
+604,"Berlin, Germany",2024-03-08,2024-03-24,4.0,James Myers,28.0,Male,German,Hostel,4000,Train,2000
+605,"Lisbon, Portugal",2023-04-16,2023-04-23,3.0,Brent Brown,30.0,Male,Portuguese,Hotel,5000,Bus,2500
+606,"Moscow, Russia",2021-04-01,2021-04-21,5.0,Melissa Davis,32.0,Female,Russian,Airbnb,6000,Train,3000
+607,"Seoul, South Korea",2022-12-24,2022-12-22,3.0,Steven Williams,35.0,Male,Korean,Hotel,7000,Train,3500
+608,"Buenos Aires, Argentina",2024-06-06,2024-06-24,7.0,Samantha Clark,28.0,Female,Argentinian,Hostel,4000,Subway,2000
+609,"Cape Town, South Africa",2022-03-01,2022-03-22,5.0,David Robertson,30.0,Male,South African,Hotel,5000,Subway,2500
+610,"Mexico City, Mexico",2020-04-14,2020-04-20,9.0,Maria Conley,32.0,Female,Mexican,Airbnb,6000,Train,3000
+611,"Istanbul, Turkey",2020-03-13,2020-03-20,5.0,David Mendez,30.0,Male,Turkish,Hotel,7000,Bus,3500
+612,"Vienna, Austria",2022-03-25,2022-04-22,11.0,Susan Dennis,35.0,Female,Austrian,Hostel,4000,Plane,2000
+613,"Singapore, Singapore",2023-04-07,2023-04-23,6.0,David Steele,28.0,Male,Singaporean,Hotel,5000,Flight,2500
+614,"Zurich, Switzerland",2020-01-22,2020-01-20,8.0,Nicole Gonzalez,30.0,Female,Swiss,Airbnb,6000,Flight,3000
+615,"Sydney, Australia",2023-11-05,2023-11-23,8.0,Andrea Schneider,35.0,Female,Australian,Hotel,7000,Train,3500
+616,"Tokyo, Japan",2022-06-27,2022-07-22,9.0,Gregory Ramirez,28.0,Male,Japanese,Hostel,4000,Plane,2000
+617,"Paris, France",2024-06-14,2024-06-24,7.0,Emily Walters,30.0,Female,French,Hotel,5000,Train,2500
+618,"New York City, USA",2023-11-21,2023-12-23,10.0,Jonathan Curtis,32.0,Male,American,Airbnb,6000,Bus,3000
+619,"London, UK",2024-09-18,2024-09-24,11.0,Shelley Roberts,35.0,Female,British,Hotel,7000,Bus,3500
+620,"Rome, Italy",2020-03-20,2020-03-20,11.0,Michael Kim,28.0,Male,Italian,Hostel,4000,Flight,2000
+621,"Bangkok, Thailand",2023-10-22,2023-10-23,9.0,Elizabeth Fletcher,30.0,Female,Vietnamese,Hotel,5000,Plane,2500
+622,"Barcelona, Spain",2021-08-18,2021-08-21,11.0,James Montgomery,32.0,Male,Spanish,Airbnb,6000,Plane,3000
+623,"Dubai, UAE",2022-04-22,2022-05-22,11.0,Kayla Graham,35.0,Female,Emirati,Hotel,7000,Train,3500
+624,"Berlin, Germany",2023-11-10,2023-11-23,7.0,Erik Pham,28.0,Male,German,Hostel,4000,Subway,2000
+625,"Lisbon, Portugal",2024-05-22,2024-05-24,9.0,Charles Gardner,30.0,Male,Portuguese,Hotel,5000,Subway,2500
+626,"Moscow, Russia",2023-10-27,2023-11-23,5.0,Sandra Rivers,32.0,Female,Russian,Airbnb,6000,Flight,3000
+627,"Seoul, South Korea",2023-02-01,2023-02-23,11.0,Tony Yu,35.0,Male,Korean,Hotel,7000,Train,3500
+628,"Buenos Aires, Argentina",2024-02-12,2024-02-24,7.0,Jeanne Campbell,28.0,Female,Argentinian,Hostel,4000,Subway,2000
+629,"Cape Town, South Africa",2020-05-07,2020-05-20,7.0,Joseph Hawkins,30.0,Male,South African,Hotel,5000,Bus,2500
+630,"Mexico City, Mexico",2021-11-21,2021-12-21,11.0,Mary Green,32.0,Female,Mexican,Airbnb,6000,Plane,3000
+631,"Istanbul, Turkey",2023-08-21,2023-08-23,10.0,Michael Cooke,30.0,Male,Turkish,Hotel,7000,Plane,3500
+632,"Vienna, Austria",2024-05-15,2024-05-24,8.0,Sara Evans,35.0,Female,Austrian,Hostel,4000,Train,2000
+633,"Singapore, Singapore",2023-02-08,2023-02-23,11.0,Nicholas Estes,28.0,Male,Singaporean,Hotel,5000,Plane,2500
+634,"Zurich, Switzerland",2024-06-22,2024-06-24,6.0,Katelyn Castro,30.0,Female,Swiss,Airbnb,6000,Bus,3000
+635,"Sydney, Australia",2021-04-08,2021-04-21,8.0,Jennifer Frederick,35.0,Female,Australian,Hotel,7000,Plane,3500
+636,"Tokyo, Japan",2021-10-01,2021-10-21,6.0,John Murphy,28.0,Male,Japanese,Hostel,4000,Flight,2000
+637,"Paris, France",2021-07-28,2021-08-21,10.0,Sheila Wilkins,30.0,Female,French,Hotel,5000,Bus,2500
+638,"New York City, USA",2021-06-29,2021-07-21,10.0,Paul Bowen,32.0,Male,American,Airbnb,6000,Train,3000
+639,"London, UK",2022-06-24,2022-07-22,7.0,Megan Roberts,35.0,Female,British,Hotel,7000,Plane,3500
+640,"Rome, Italy",2021-11-21,2021-11-21,8.0,Christopher Delacruz,28.0,Male,Italian,Hostel,4000,Car,2000
+641,"Bangkok, Thailand",2021-01-02,2021-01-21,5.0,Olivia Jimenez,30.0,Female,Vietnamese,Hotel,5000,Car,2500
+642,"Barcelona, Spain",2021-11-19,2021-11-21,8.0,Alexander Phillips,32.0,Male,Spanish,Airbnb,6000,Subway,3000
+643,"Dubai, UAE",2023-06-17,2023-06-23,7.0,Haley Lin,35.0,Female,Emirati,Hotel,7000,Flight,3500
+644,"Berlin, Germany",2023-12-02,2023-12-23,7.0,Michael White,28.0,Male,German,Hostel,4000,Train,2000
+645,"Lisbon, Portugal",2021-11-21,2021-12-21,10.0,Charles Martin,30.0,Male,Portuguese,Hotel,5000,Subway,2500
+646,"Moscow, Russia",2021-01-06,2021-01-21,7.0,Barbara Davis,32.0,Female,Russian,Airbnb,6000,Bus,3000
+647,"Seoul, South Korea",2023-03-18,2023-03-23,8.0,Andrew Lawson,35.0,Male,Korean,Hotel,7000,Train,3500
+648,"Buenos Aires, Argentina",2021-03-22,2021-03-21,6.0,Kathy Mills,28.0,Female,Argentinian,Hostel,4000,Car,2000
+649,"Cape Town, South Africa",2020-01-14,2020-01-20,9.0,Joseph Hebert,30.0,Male,South African,Hotel,5000,Train,2500
+650,"Mexico City, Mexico",2022-05-30,2022-06-22,7.0,Lauren Williamson,32.0,Female,Mexican,Airbnb,6000,Flight,3000
+651,"Istanbul, Turkey",2020-10-26,2020-11-20,9.0,Charles Hudson,30.0,Male,Turkish,Hotel,7000,Flight,3500
+652,"Vienna, Austria",2020-01-06,2020-01-20,10.0,Kristin White,35.0,Female,Austrian,Hostel,4000,Car,2000
+653,"Singapore, Singapore",2021-10-08,2021-10-21,6.0,Samuel Jones,28.0,Male,Singaporean,Hotel,5000,Flight,2500
+654,"Zurich, Switzerland",2023-09-20,2023-09-23,5.0,Cassie Harper,30.0,Female,Swiss,Airbnb,6000,Train,3000
+655,"Sydney, Australia",2022-12-14,2022-12-22,10.0,Catherine Hayes,35.0,Female,Australian,Hotel,7000,Car,3500
+656,"Tokyo, Japan",2020-01-22,2020-02-20,10.0,Eric Jimenez,28.0,Male,Japanese,Hostel,4000,Subway,2000
+657,"Paris, France",2024-03-20,2024-03-24,5.0,Mary Conway,30.0,Female,French,Hotel,5000,Train,2500
+658,"New York City, USA",2022-04-14,2022-04-22,7.0,Timothy Mitchell,32.0,Male,American,Airbnb,6000,Bus,3000
+659,"London, UK",2022-08-03,2022-08-22,7.0,Lori Fowler,35.0,Female,British,Hotel,7000,Flight,3500
+660,"Rome, Italy",2022-12-13,2022-12-22,8.0,Nicholas Stevens,28.0,Male,Italian,Hostel,4000,Car,2000
+661,"Bangkok, Thailand",2023-02-05,2023-02-23,9.0,Brittany Hays,30.0,Female,Vietnamese,Hotel,5000,Plane,2500
+662,"Barcelona, Spain",2022-02-13,2022-02-22,11.0,Jared Pittman,32.0,Male,Spanish,Airbnb,6000,Flight,3000
+663,"Dubai, UAE",2021-06-13,2021-06-21,7.0,Lori Carr,35.0,Female,Emirati,Hotel,7000,Plane,3500
+664,"Berlin, Germany",2024-10-07,2024-10-24,10.0,Tyler Johnson,28.0,Male,German,Hostel,4000,Train,2000
+665,"Lisbon, Portugal",2023-11-06,2023-11-23,9.0,Angel Willis,30.0,Male,Portuguese,Hotel,5000,Flight,2500
+666,"Moscow, Russia",2021-01-24,2021-01-21,7.0,Tina Taylor,32.0,Female,Russian,Airbnb,6000,Plane,3000
+667,"Seoul, South Korea",2024-06-20,2024-06-24,10.0,Ray Nichols,35.0,Male,Korean,Hotel,7000,Bus,3500
+668,"Buenos Aires, Argentina",2024-03-13,2024-03-24,11.0,Kathy Gutierrez,28.0,Female,Argentinian,Hostel,4000,Bus,2000
+669,"Cape Town, South Africa",2024-01-17,2024-01-24,9.0,John Delgado,30.0,Male,South African,Hotel,5000,Train,2500
+670,"Mexico City, Mexico",2020-02-04,2020-02-20,8.0,Betty Schmidt,32.0,Female,Mexican,Airbnb,6000,Bus,3000
+671,"Istanbul, Turkey",2022-07-17,2022-07-22,10.0,Christopher Garrison,30.0,Male,Turkish,Hotel,7000,Bus,3500
+672,"Vienna, Austria",2020-01-01,2020-01-20,6.0,Nichole Garcia,35.0,Female,Austrian,Hostel,4000,Car,2000
+673,"Singapore, Singapore",2020-04-13,2020-04-20,6.0,Jeffrey Valdez,28.0,Male,Singaporean,Hotel,5000,Car,2500
+674,"Zurich, Switzerland",2024-04-21,2024-05-24,11.0,Katelyn Perez,30.0,Female,Swiss,Airbnb,6000,Subway,3000
+675,"Sydney, Australia",2021-12-09,2021-12-21,11.0,Sarah Reed,35.0,Female,Australian,Hotel,7000,Train,3500
+676,"Tokyo, Japan",2024-04-02,2024-04-24,7.0,Gabriel Hall,28.0,Male,Japanese,Hostel,4000,Car,2000
+677,"Paris, France",2024-05-25,2024-05-24,5.0,Megan Brown,30.0,Female,French,Hotel,5000,Plane,2500
+678,"New York City, USA",2023-11-22,2023-11-23,6.0,Jeff Ramirez,32.0,Male,American,Airbnb,6000,Plane,3000
+679,"London, UK",2020-12-31,2021-01-21,8.0,Janet Marshall,35.0,Female,British,Hotel,7000,Subway,3500
+680,"Rome, Italy",2023-08-04,2023-08-23,6.0,James Jones,28.0,Male,Italian,Hostel,4000,Plane,2000
+681,"Bangkok, Thailand",2024-06-27,2024-07-24,8.0,Alisha Butler,30.0,Female,Vietnamese,Hotel,5000,Car,2500
+682,"Barcelona, Spain",2020-05-27,2020-06-20,6.0,William Brock,32.0,Male,Spanish,Airbnb,6000,Car,3000
+683,"Dubai, UAE",2020-09-26,2020-10-20,6.0,Tracy Davis,35.0,Female,Emirati,Hotel,7000,Train,3500
+684,"Berlin, Germany",2024-02-21,2024-03-24,10.0,Brian Velazquez,28.0,Male,German,Hostel,4000,Bus,2000
+685,"Lisbon, Portugal",2024-07-29,2024-08-24,5.0,Matthew Chapman,30.0,Male,Portuguese,Hotel,5000,Train,2500
+686,"Moscow, Russia",2021-03-22,2021-03-21,9.0,Lauren Rowland,32.0,Female,Russian,Airbnb,6000,Plane,3000
+687,"Seoul, South Korea",2021-08-07,2021-08-21,6.0,Shane Osborne,35.0,Male,Korean,Hotel,7000,Flight,3500
+688,"Buenos Aires, Argentina",2020-07-03,2020-07-20,7.0,Rebecca Anderson,28.0,Female,Argentinian,Hostel,4000,Flight,2000
+689,"Cape Town, South Africa",2023-07-19,2023-07-23,10.0,Jason Johnson,30.0,Male,South African,Hotel,5000,Car,2500
+690,"Mexico City, Mexico",2021-11-27,2021-12-21,5.0,Stephanie Page,32.0,Female,Mexican,Airbnb,6000,Subway,3000
+691,"Istanbul416,""London, UK",2024-02-06,2024-02-24,10.0,Alexandra Meyer,35.0,Female,British,Hotel,7000,Subway,3500
+692,"Rome, Italy",2020-06-02,2020-06-20,9.0,George Herrera,28.0,Male,Italian,Hostel,4000,Bus,2000
+693,"Bangkok, Thailand",2024-08-07,2024-08-24,9.0,Kathryn Miller,30.0,Female,Vietnamese,Hotel,5000,Plane,2500
+694,"Barcelona, Spain",2021-06-12,2021-06-21,8.0,Bruce Scott,32.0,Male,Spanish,Airbnb,6000,Flight,3000
+695,"Dubai, UAE",2024-04-27,2024-05-24,9.0,Terri Grant,35.0,Female,Emirati,Hotel,7000,Plane,3500
+696,"Berlin, Germany",2023-08-11,2023-08-23,8.0,Brett Harris,28.0,Male,German,Hostel,4000,Plane,2000
+697,"Lisbon, Portugal",2021-08-19,2021-08-21,8.0,Lee Ryan,30.0,Male,Portuguese,Hotel,5000,Flight,2500
+698,"Moscow, Russia",2022-11-30,2022-12-22,7.0,Amanda James,32.0,Female,Russian,Airbnb,6000,Plane,3000
+699,"Seoul, South Korea",2023-09-02,2023-09-23,7.0,James Martinez,35.0,Male,Korean,Hotel,7000,Bus,3500
+700,"Buenos Aires, Argentina",2022-07-15,2022-07-22,5.0,Lisa Collins,28.0,Female,Argentinian,Hostel,4000,Car,2000
+701,"Cape Town, South Africa",2024-10-20,2024-10-24,8.0,Dustin Robinson,30.0,Male,South African,Hotel,5000,Flight,2500
+702,"Mexico City, Mexico",2020-03-03,2020-03-20,6.0,Tanya Jimenez,32.0,Female,Mexican,Airbnb,6000,Car,3000
+703,"Istanbul, Turkey",2021-02-26,2021-03-21,10.0,Trevor Clark,30.0,Male,Turkish,Hotel,7000,Bus,3500
+704,"Vienna, Austria",2023-07-28,2023-08-23,11.0,Patricia Chapman,35.0,Female,Austrian,Hostel,4000,Flight,2000
+705,"Singapore, Singapore",2022-08-17,2022-08-22,7.0,Justin Mccall,28.0,Male,Singaporean,Hotel,5000,Flight,2500
+706,"Zurich, Switzerland",2023-12-22,2023-12-23,5.0,Nicole Newman,30.0,Female,Swiss,Airbnb,6000,Flight,3000
+707,"Sydney, Australia",2022-08-28,2022-09-22,9.0,Natalie Friedman,35.0,Female,Australian,Hotel,7000,Plane,3500
+708,"Tokyo, Japan",2021-02-05,2021-02-21,11.0,Christopher Miller,28.0,Male,Japanese,Hostel,4000,Plane,2000
+709,"Paris, France",2024-08-14,2024-08-24,9.0,Nancy Campbell,30.0,Female,French,Hotel,5000,Train,2500
+710,"New York City, USA",2021-01-02,2021-01-21,7.0,Mark Lewis,32.0,Male,American,Airbnb,6000,Bus,3000
+711,"London, UK",2023-02-17,2023-02-23,9.0,Kelly Wilson,35.0,Female,British,Hotel,7000,Bus,3500
+712,"Rome, Italy",2023-12-10,2023-12-23,7.0,Donald Howard,28.0,Male,Italian,Hostel,4000,Bus,2000
+713,"Bangkok, Thailand",2023-03-24,2023-04-23,9.0,Hannah Walker,30.0,Female,Vietnamese,Hotel,5000,Subway,2500
+714,"Barcelona, Spain",2024-03-03,2024-03-24,10.0,Jonathan Mullen,32.0,Male,Spanish,Airbnb,6000,Train,3000
+715,"Dubai, UAE",2021-12-25,2022-01-22,8.0,Cassidy Sawyer,35.0,Female,Emirati,Hotel,7000,Car,3500
+716,"Berlin, Germany",2020-05-19,2020-05-20,6.0,Terry Robertson,28.0,Male,German,Hostel,4000,Plane,2000
+717,"Lisbon, Portugal",2022-10-17,2022-10-22,11.0,William Mcdonald,30.0,Male,Portuguese,Hotel,5000,Train,2500
+718,"Moscow, Russia",2022-07-24,2022-08-22,8.0,Stacy Malone,32.0,Female,Russian,Airbnb,6000,Car,3000
+719,"Seoul, South Korea",2023-01-25,2023-02-23,11.0,David Jones,35.0,Male,Korean,Hotel,7000,Car,3500
+720,"Buenos Aires, Argentina",2020-05-11,2020-05-20,10.0,Ashley Smith,28.0,Female,Argentinian,Hostel,4000,Train,2000
+721,"Cape Town, South Africa",2021-06-01,2021-06-21,5.0,Michael Hall,30.0,Male,South African,Hotel,5000,Car,2500
+722,"Mexico City, Mexico",2022-10-01,2022-10-22,9.0,Jasmine Walters,32.0,Female,Mexican,Airbnb,6000,Train,3000
+723,"Istanbul, Turkey",2021-02-05,2021-02-21,11.0,Thomas Johnson,30.0,Male,Turkish,Hotel,7000,Flight,3500
+724,"Vienna, Austria",2022-11-12,2022-11-22,11.0,Jennifer Harris,35.0,Female,Austrian,Hostel,4000,Subway,2000
+725,"Singapore, Singapore",2020-01-23,2020-02-20,9.0,Todd Duran,28.0,Male,Singaporean,Hotel,5000,Subway,2500
+726,"Zurich, Switzerland",2022-01-23,2022-01-22,8.0,Elizabeth Byrd,30.0,Female,Swiss,Airbnb,6000,Train,3000
+727,"Sydney, Australia",2024-03-30,2024-04-24,6.0,Shelley Wolf,35.0,Female,Australian,Hotel,7000,Bus,3500
+728,"Tokyo, Japan",2020-10-11,2020-10-20,10.0,Stephen Gray,28.0,Male,Japanese,Hostel,4000,Plane,2000
+729,"Paris, France",2024-06-19,2024-06-24,10.0,Brooke Cardenas,30.0,Female,French,Hotel,5000,Car,2500
+730,"New York City, USA",2023-07-21,2023-07-23,9.0,Travis Lawrence,32.0,Male,American,Airbnb,6000,Subway,3000
+731,"London, UK",2022-06-23,2022-06-22,6.0,Ariel Turner,35.0,Female,British,Hotel,7000,Plane,3500
+732,"Rome, Italy",2022-10-27,2022-11-22,11.0,Daniel Richmond,28.0,Male,Italian,Hostel,4000,Flight,2000
+733,"Bangkok, Thailand",2022-02-10,2022-02-22,6.0,Danielle Dawson,30.0,Female,Vietnamese,Hotel,5000,Plane,2500
+734,"Barcelona, Spain",2022-05-11,2022-05-22,9.0,Raymond Hill,32.0,Male,Spanish,Airbnb,6000,Flight,3000
+735,"Dubai, UAE",2024-02-16,2024-02-24,11.0,Alisha Butler,35.0,Female,Emirati,Hotel,7000,Plane,3500
+736,"Berlin, Germany",2023-07-07,2023-07-23,7.0,Edward Williams,28.0,Male,German,Hostel,4000,Bus,2000
+737,"Lisbon, Portugal",2023-02-05,2023-02-23,9.0,William Cross,30.0,Male,Portuguese,Hotel,5000,Flight,2500
+738,"Moscow, Russia",2022-08-29,2022-09-22,10.0,Olivia Baker,32.0,Female,Russian,Airbnb,6000,Bus,3000
+739,"Seoul, South Korea",2022-11-15,2022-11-22,5.0,Joshua Colon,35.0,Male,Korean,Hotel,7000,Car,3500
+740,"Buenos Aires, Argentina",2023-04-04,2023-04-23,6.0,Marilyn Rose,28.0,Female,Argentinian,Hostel,4000,Subway,2000
+741,"Cape Town, South Africa",2020-12-02,2020-12-20,6.0,Jose Lee,30.0,Male,South African,Hotel,5000,Subway,2500
+742,"Mexico City, Mexico",2023-08-30,2023-09-23,8.0,Taylor Alvarado,32.0,Female,Mexican,Airbnb,6000,Flight,3000
+743,"Istanbul, Turkey",2022-06-07,2022-06-22,6.0,Thomas Adams,30.0,Male,Turkish,Hotel,7000,Bus,3500
+744,"Vienna, Austria",2024-08-30,2024-09-24,5.0,Cassandra Perez,35.0,Female,Austrian,Hostel,4000,Subway,2000
+745,"Singapore, Singapore",2022-07-29,2022-08-22,10.0,Adam Smith,28.0,Male,Singaporean,Hotel,5000,Train,2500
+746,"Zurich, Switzerland",2023-06-02,2023-06-23,7.0,Angela Smith,30.0,Female,Swiss,Airbnb,6000,Flight,3000
+747,"Sydney, Australia",2022-10-11,2022-10-22,10.0,Christine Ramirez,35.0,Female,Australian,Hotel,7000,Flight,3500
+748,"Tokyo, Japan",2021-04-20,2021-05-21,11.0,Elijah Williams,28.0,Male,Japanese,Hostel,4000,Subway,2000
+749,"Paris, France",2021-04-04,2021-04-21,7.0,Kristina Deleon,30.0,Female,French,Hotel,5000,Car,2500
+750,"New York City, USA",2020-06-04,2020-06-20,9.0,Samuel Hayes,32.0,Male,American,Airbnb,6000,Bus,3000
+751,"London, UK",2022-01-27,2022-02-22,9.0,Jenna Pham,35.0,Female,British,Hotel,7000,Car,3500
+752,"Rome, Italy",2020-06-06,2020-06-20,10.0,Kevin Gonzalez,28.0,Male,Italian,Hostel,4000,Train,2000
+753,"Bangkok, Thailand",2022-02-06,2022-02-22,11.0,Emma Wiley,30.0,Female,Vietnamese,Hotel,5000,Train,2500
+754,"Barcelona, Spain",2022-11-22,2022-12-22,10.0,Jeremy Jones,32.0,Male,Spanish,Airbnb,6000,Train,3000
+755,"Dubai, UAE",2023-08-31,2023-09-23,7.0,Leslie Morales,35.0,Female,Emirati,Hotel,7000,Flight,3500
+756,"Berlin, Germany",2024-02-11,2024-02-24,8.0,Roger Perez,28.0,Male,German,Hostel,4000,Plane,2000
+757,"Lisbon, Portugal",2020-10-24,2020-11-20,10.0,Frederick Horton,30.0,Male,Portuguese,Hotel,5000,Plane,2500
+758,"Moscow, Russia",2020-03-22,2020-03-20,8.0,Marissa Taylor,32.0,Female,Russian,Airbnb,6000,Plane,3000
+759,"Seoul, South Korea",2022-05-25,2022-06-22,10.0,Daniel Donaldson,35.0,Male,Korean,Hotel,7000,Train,3500
+760,"Buenos Aires, Argentina",2020-12-10,2020-12-20,8.0,Sheryl Reed,28.0,Female,Argentinian,Hostel,4000,Plane,2000
+761,"Cape Town, South Africa",2020-07-05,2020-07-20,9.0,Dennis Myers,30.0,Male,South African,Hotel,5000,Train,2500
+762,"Mexico City, Mexico",2023-04-17,2023-04-23,8.0,Kendra Leon,32.0,Female,Mexican,Airbnb,6000,Plane,3000
+763,"Istanbul, Turkey",2022-04-16,2022-04-22,8.0,Daniel Johnson,30.0,Male,Turkish,Hotel,7000,Plane,3500
+764,"Vienna, Austria",2024-09-18,2024-09-24,8.0,Lauren Mcguire,35.0,Female,Austrian,Hostel,4000,Plane,2000
+765,"Singapore, Singapore",2023-09-04,2023-09-23,9.0,David Hernandez,28.0,Male,Singaporean,Hotel,5000,Subway,2500
+766,"Zurich, Switzerland",2022-04-06,2022-04-22,9.0,Elizabeth Hernandez,30.0,Female,Swiss,Airbnb,6000,Train,3000
+767,"Sydney, Australia",2024-01-18,2024-01-24,11.0,Michelle Murray,35.0,Female,Australian,Hotel,7000,Car,3500
+768,"Tokyo, Japan",2022-02-10,2022-02-22,7.0,Nathan Fowler,28.0,Male,Japanese,Hostel,4000,Bus,2000
+769,"Paris, France",2022-06-15,2022-06-22,10.0,Joyce Harrison,30.0,Female,French,Hotel,5000,Subway,2500
+770,"New York City, USA",2020-12-28,2021-01-21,10.0,Luis Simmons,32.0,Male,American,Airbnb,6000,Bus,3000
+771,"London, UK",2023-09-05,2023-09-23,9.0,Jaclyn Williams,35.0,Female,British,Hotel,7000,Car,3500
+772,"Rome, Italy",2022-05-17,2022-05-22,10.0,Christopher Harris,28.0,Male,Italian,Hostel,4000,Flight,2000
+773,"Bangkok, Thailand",2021-09-14,2021-09-21,6.0,Madison Gilbert,30.0,Female,Vietnamese,Hotel,5000,Train,2500
+774,"Barcelona, Spain",2024-02-29,2024-03-24,11.0,Jose Harris,32.0,Male,Spanish,Airbnb,6000,Plane,3000
+775,"Dubai, UAE",2020-06-20,2020-06-20,5.0,Sandra Dixon,35.0,Female,Emirati,Hotel,7000,Plane,3500
+776,"Berlin, Germany",2021-11-16,2021-11-21,9.0,Eric Lucero,28.0,Male,German,Hostel,4000,Train,2000
+777,"Lisbon, Portugal",2023-04-05,2023-04-23,7.0,Lee Arroyo,30.0,Male,Portuguese,Hotel,5000,Flight,2500
+778,"Moscow, Russia",2022-04-20,2022-04-22,6.0,April Knight,32.0,Female,Russian,Airbnb,6000,Car,3000
+779,"Seoul, South Korea",2021-09-24,2021-10-21,8.0,Michael Warner,35.0,Male,Korean,Hotel,7000,Car,3500
+780,"Buenos Aires, Argentina",2022-02-10,2022-02-22,9.0,Angela Medina,28.0,Female,Argentinian,Hostel,4000,Subway,2000
+781,"Cape Town, South Africa",2022-09-02,2022-09-22,8.0,Kyle Murray,30.0,Male,South African,Hotel,5000,Plane,2500
+782,"Mexico City, Mexico",2022-01-22,2022-02-22,11.0,Tanya Nguyen,32.0,Female,Mexican,Airbnb,6000,Flight,3000
+783,"Istanbul, Turkey",2021-03-02,2021-03-21,10.0,Martin Hubbard,30.0,Male,Turkish,Hotel,7000,Bus,3500
+784,"Vienna, Austria",2022-01-27,2022-02-22,5.0,Taylor Brown,35.0,Female,Austrian,Hostel,4000,Plane,2000
+785,"Singapore, Singapore",2022-04-30,2022-05-22,9.0,William Long,28.0,Male,Singaporean,Hotel,5000,Bus,2500
+786,"Zurich, Switzerland",2024-04-12,2024-04-24,10.0,Elizabeth Hill,30.0,Female,Swiss,Airbnb,6000,Bus,3000
+787,"Sydney, Australia",2022-04-24,2022-05-22,7.0,Angela Ware,35.0,Female,Australian,Hotel,7000,Subway,3500
+788,"Tokyo, Japan",2022-07-11,2022-07-22,9.0,Jack Reilly,28.0,Male,Japanese,Hostel,4000,Car,2000
+789,"Paris, France",2022-09-02,2022-09-22,9.0,Andrea Vasquez,30.0,Female,French,Hotel,5000,Bus,2500
+790,"New York City, USA",2022-11-01,2022-11-22,8.0,Roberto Gomez,32.0,Male,American,Airbnb,6000,Train,3000
+791,"London, UK",2022-07-02,2022-07-22,6.0,Teresa Jordan,35.0,Female,British,Hotel,7000,Bus,3500
+792,"Rome, Italy",2024-09-05,2024-09-24,7.0,Christopher Rivera,28.0,Male,Italian,Hostel,4000,Plane,2000
+793,"Bangkok, Thailand",2024-03-07,2024-03-24,5.0,Mary Chavez,30.0,Female,Vietnamese,Hotel,5000,Subway,2500
+794,"Barcelona, Spain",2023-04-24,2023-04-23,5.0,Derek Ryan,32.0,Male,Spanish,Airbnb,6000,Flight,3000
+795,"Dubai, UAE",2024-08-20,2024-08-24,6.0,Jill Diaz,35.0,Female,Emirati,Hotel,7000,Plane,3500
+796,"Berlin, Germany",2022-11-19,2022-11-22,8.0,James Payne,28.0,Male,German,Hostel,4000,Subway,2000
+797,"Lisbon, Portugal",2020-06-07,2020-06-20,10.0,Joseph Burke,30.0,Male,Portuguese,Hotel,5000,Car,2500
+798,"Moscow, Russia",2020-06-25,2020-07-20,10.0,Amanda Moody,32.0,Female,Russian,Airbnb,6000,Train,3000
+799,"Seoul, South Korea",2020-09-02,2020-09-20,5.0,Justin Mccarty,35.0,Male,Korean,Hotel,7000,Car,3500
+800,"Buenos Aires, Argentina",2022-07-21,2022-07-22,8.0,Kathryn Dudley,28.0,Female,Argentinian,Hostel,4000,Bus,2000
+801,"Cape Town, South Africa",2022-10-07,2022-10-22,8.0,John Mendez,30.0,Male,South African,Hotel,5000,Train,2500
+802,"Mexico City, Mexico",2024-09-29,2024-10-24,11.0,Carmen Jones,32.0,Female,Mexican,Airbnb,6000,Plane,3000
+803,"Istanbul, Turkey",2020-02-11,2020-02-20,8.0,Terry Whitehead,30.0,Male,Turkish,Hotel,7000,Bus,3500
+804,"Vienna, Austria",2024-08-24,2024-09-24,9.0,Penny Carter,35.0,Female,Austrian,Hostel,4000,Subway,2000
+805,"Singapore, Singapore",2023-12-01,2023-12-23,11.0,Walter Perez,28.0,Male,Singaporean,Hotel,5000,Subway,2500
+806,"Zurich, Switzerland",2023-05-19,2023-05-23,11.0,Monica Bruce,30.0,Female,Swiss,Airbnb,6000,Plane,3000
+807,"Sydney, Australia",2020-08-26,2020-09-20,7.0,Anna Kelley,35.0,Female,Australian,Hotel,7000,Train,3500
+808,"Tokyo, Japan",2022-12-05,2022-12-22,11.0,Richard Dawson,28.0,Male,Japanese,Hostel,4000,Bus,2000
+809,"Paris, France",2020-10-09,2020-10-20,5.0,Michelle Bonilla,30.0,Female,French,Hotel,5000,Flight,2500
+810,"New York City, USA",2021-03-16,2021-03-21,6.0,Aaron Reyes,32.0,Male,American,Airbnb,6000,Subway,3000
+811,"London, UK",2023-03-30,2023-04-23,11.0,Natasha White,35.0,Female,British,Hotel,7000,Flight,3500
+812,"Rome, Italy",2021-05-15,2021-05-21,8.0,Joseph Jones,28.0,Male,Italian,Hostel,4000,Flight,2000
+813,"Bangkok, Thailand",2020-07-05,2020-07-20,8.0,Amanda Mitchell,30.0,Female,Vietnamese,Hotel,5000,Plane,2500
+814,"Barcelona, Spain",2023-07-12,2023-07-23,10.0,Anthony Cowan,32.0,Male,Spanish,Airbnb,6000,Flight,3000
+815,"Dubai, UAE",2022-09-17,2022-09-22,11.0,Anna Garcia,35.0,Female,Emirati,Hotel,7000,Train,3500
+816,"Berlin, Germany",2022-07-08,2022-07-22,10.0,Rodney Soto,28.0,Male,German,Hostel,4000,Flight,2000
+817,"Lisbon, Portugal",2024-10-22,2024-10-24,5.0,Jeremy Mejia,30.0,Male,Portuguese,Hotel,5000,Flight,2500
+818,"Moscow, Russia",2022-05-21,2022-05-22,7.0,Carla Stevenson,32.0,Female,Russian,Airbnb,6000,Subway,3000
+819,"Seoul, South Korea",2021-01-01,2021-01-21,9.0,Larry Branch,35.0,Male,Korean,Hotel,7000,Bus,3500
+820,"Buenos Aires, Argentina",2024-05-10,2024-05-24,9.0,Joyce Brown,28.0,Female,Argentinian,Hostel,4000,Flight,2000
+821,"Cape Town, South Africa",2024-08-13,2024-08-24,5.0,Joel Hodges,30.0,Male,South African,Hotel,5000,Plane,2500
+822,"Mexico City, Mexico",2023-12-06,2023-12-23,6.0,Debra Carroll,32.0,Female,Mexican,Airbnb,6000,Car,3000
+823,"Istanbul, Turkey",2023-01-13,2023-01-23,11.0,Cody Lawrence,30.0,Male,Turkish,Hotel,7000,Flight,3500
+824,"Vienna, Austria",2022-04-03,2022-04-22,9.0,Marissa Barrett,35.0,Female,Austrian,Hostel,4000,Subway,2000
+825,"Singapore, Singapore",2022-04-20,2022-04-22,5.0,Michael Owens,28.0,Male,Singaporean,Hotel,5000,Plane,2500
+826,"Zurich, Switzerland",2021-02-01,2021-02-21,8.0,Patricia Hughes,30.0,Female,Swiss,Airbnb,6000,Bus,3000
+827,"Sydney, Australia",2022-07-10,2022-07-22,5.0,Diana Davis,35.0,Female,Australian,Hotel,7000,Subway,3500
+828,"Tokyo, Japan",2023-05-12,2023-05-23,9.0,Cody Carlson,28.0,Male,Japanese,Hostel,4000,Car,2000
+829,"Paris, France",2021-07-20,2021-07-21,8.0,Wendy Campos,30.0,Female,French,Hotel,5000,Subway,2500
+830,"New York City, USA",2021-10-01,2021-10-21,11.0,Arthur Dunn,32.0,Male,American,Airbnb,6000,Subway,3000
+831,"London, UK",2022-03-27,2022-04-22,5.0,Linda Bridges,35.0,Female,British,Hotel,7000,Car,3500
+832,"Rome, Italy",2021-09-25,2021-10-21,10.0,Scott Medina,28.0,Male,Italian,Hostel,4000,Flight,2000
+833,"Bangkok, Thailand",2023-05-23,2023-05-23,8.0,Traci Barton,30.0,Female,Vietnamese,Hotel,5000,Car,2500
+834,"Barcelona, Spain",2023-11-16,2023-11-23,11.0,Edward Silva,32.0,Male,Spanish,Airbnb,6000,Bus,3000
+835,"Dubai, UAE",2020-06-05,2020-06-20,11.0,Karen Thompson,35.0,Female,Emirati,Hotel,7000,Train,3500
+836,"Berlin, Germany",2023-11-09,2023-11-23,6.0,Victor Bernard,28.0,Male,German,Hostel,4000,Train,2000
+837,"Lisbon, Portugal",2024-06-06,2024-06-24,6.0,Jesse Cobb,30.0,Male,Portuguese,Hotel,5000,Subway,2500
+838,"Moscow, Russia",2021-08-21,2021-08-21,8.0,Jillian Love,32.0,Female,Russian,Airbnb,6000,Subway,3000
+839,"Seoul, South Korea",2020-04-07,2020-04-20,8.0,Joseph Tanner,35.0,Male,Korean,Hotel,7000,Plane,3500
+840,"Buenos Aires, Argentina",2021-07-09,2021-07-21,5.0,Kelsey Perry,28.0,Female,Argentinian,Hostel,4000,Plane,2000
+841,"Cape Town, South Africa",2024-03-15,2024-03-24,8.0,Victor Padilla,30.0,Male,South African,Hotel,5000,Train,2500
+842,"Mexico City, Mexico",2022-12-26,2023-01-23,9.0,Crystal Ware,32.0,Female,Mexican,Airbnb,6000,Flight,3000
+843,"Istanbul, Turkey",2024-03-04,2024-03-24,9.0,John Rios,30.0,Male,Turkish,Hotel,7000,Subway,3500
+844,"Vienna, Austria",2022-03-11,2022-03-22,8.0,Susan Fleming,35.0,Female,Austrian,Hostel,4000,Plane,2000
+845,"Singapore, Singapore",2021-01-23,2021-01-21,5.0,Trevor Martin,28.0,Male,Singaporean,Hotel,5000,Subway,2500
+846,"Zurich, Switzerland",2024-02-20,2024-02-24,8.0,Lisa Smith,30.0,Female,Swiss,Airbnb,6000,Train,3000
+847,"Sydney, Australia",2023-04-10,2023-04-23,6.0,Kelly Munoz,35.0,Female,Australian,Hotel,7000,Subway,3500
+848,"Tokyo, Japan",2020-06-09,2020-06-20,10.0,Scott Ray,28.0,Male,Japanese,Hostel,4000,Plane,2000
+849,"Paris, France",2021-12-13,2021-12-21,7.0,Kathleen Evans,30.0,Female,French,Hotel,5000,Car,2500
+850,"New York City, USA",2022-09-22,2022-09-22,8.0,Steven Oconnell,32.0,Male,American,Airbnb,6000,Car,3000
+851,"London, UK",2024-07-16,2024-07-24,5.0,Kaitlin Lutz,35.0,Female,British,Hotel,7000,Plane,3500
+852,"Rome, Italy",2021-05-29,2021-06-21,8.0,Derek Todd,28.0,Male,Italian,Hostel,4000,Train,2000
+853,"Bangkok, Thailand",2021-01-05,2021-01-21,5.0,Madeline Thompson,30.0,Female,Vietnamese,Hotel,5000,Subway,2500
+854,"Barcelona, Spain",2022-01-19,2022-01-22,7.0,Justin Bowen,32.0,Male,Spanish,Airbnb,6000,Train,3000
+855,"Dubai, UAE",2022-02-09,2022-02-22,10.0,Lauren Lawson,35.0,Female,Emirati,Hotel,7000,Bus,3500
+856,"Berlin, Germany",2022-04-20,2022-04-22,10.0,Andrew Lopez,28.0,Male,German,Hostel,4000,Flight,2000
+857,"Lisbon, Portugal",2022-04-03,2022-04-22,7.0,Timothy Gross,30.0,Male,Portuguese,Hotel,5000,Bus,2500
+858,"Moscow, Russia",2020-07-28,2020-08-20,6.0,Joanne Calderon,32.0,Female,Russian,Airbnb,6000,Bus,3000
+859,"Seoul, South Korea",2024-09-22,2024-09-24,6.0,John Gray,35.0,Male,Korean,Hotel,7000,Flight,3500
+860,"Buenos Aires, Argentina",2024-02-12,2024-02-24,7.0,Kimberly Parker,28.0,Female,Argentinian,Hostel,4000,Subway,2000
+861,"Cape Town, South Africa",2023-08-12,2023-08-23,5.0,Steven Houston,30.0,Male,South African,Hotel,5000,Plane,2500
+862,"Mexico City, Mexico",2021-06-05,2021-06-21,8.0,Caitlin Jackson,32.0,Female,Mexican,Airbnb,6000,Train,3000
+863,"Istanbul, Turkey",2023-11-06,2023-11-23,4.0,Shane Cobb,30.0,Male,Turkish,Hotel,7000,Bus,3500
+864,"Vienna, Austria",2023-01-23,2023-02-23,14.0,Alexa Mendez,35.0,Female,Austrian,Hostel,4000,Bus,2000
+865,"Singapore, Singapore",2022-02-07,2022-02-22,11.0,Daryl Cain,28.0,Male,Singaporean,Hotel,5000,Plane,2500
+866,"Zurich, Switzerland",2021-08-05,2021-08-21,10.0,Caitlin Callahan,30.0,Female,Swiss,Airbnb,6000,Car,3000
+867,"Sydney, Australia",2023-03-23,2023-03-23,3.0,Kara Burke,35.0,Female,Australian,Hotel,7000,Car,3500
+868,"Tokyo, Japan",2022-10-25,2022-11-22,8.0,George Richmond,28.0,Male,Japanese,Hostel,4000,Flight,2000
+869,"Paris, France",2022-10-24,2022-10-22,5.0,Patricia Evans,30.0,Female,French,Hotel,5000,Flight,2500
+870,"New York City, USA",2021-10-11,2021-10-21,11.0,Michael Rodriguez,32.0,Male,American,Airbnb,6000,Subway,3000
+871,"London, UK",2020-01-09,2020-01-20,8.0,Laura Hernandez,35.0,Female,British,Hotel,7000,Flight,3500
+872,"Rome, Italy",2024-01-18,2024-01-24,10.0,Thomas Bowers,28.0,Male,Italian,Hostel,4000,Train,2000
+873,"Bangkok, Thailand",2023-06-01,2023-06-23,8.0,Shannon Obrien,30.0,Female,Vietnamese,Hotel,5000,Subway,2500
+874,"Barcelona, Spain",2023-10-01,2023-10-23,13.0,Jacob Miller,32.0,Male,Spanish,Airbnb,6000,Bus,3000
+875,"Dubai, UAE",2021-09-26,2021-09-21,4.0,Stephen Palmer,30.0,Male,Turkish,Hotel,7000,Bus,3500
+876,"Vienna, Austria",2023-03-29,2023-04-23,5.0,Kelsey Martinez,35.0,Female,Austrian,Hostel,4000,Car,2000
+877,"Singapore, Singapore",2022-01-19,2022-01-22,9.0,Anthony Trujillo,28.0,Male,Singaporean,Hotel,5000,Bus,2500
+878,"Zurich, Switzerland",2021-08-24,2021-09-21,8.0,Candace Davidson,30.0,Female,Swiss,Airbnb,6000,Plane,3000
+879,"Sydney, Australia",2023-02-15,2023-02-23,10.0,Margaret Lynch,35.0,Female,Australian,Hotel,7000,Bus,3500
+880,"Tokyo, Japan",2022-06-02,2022-06-22,4.0,David Schmidt,28.0,Male,Japanese,Hostel,4000,Flight,2000
+881,"Paris, France",2024-04-20,2024-05-24,11.0,Carla Williams,30.0,Female,French,Hotel,5000,Bus,2500
+882,"New York City, USA",2023-06-04,2023-06-23,13.0,Jeffery Hall,32.0,Male,American,Airbnb,6000,Car,3000
+883,"London, UK",2020-12-31,2021-01-21,3.0,Rachel Allen,35.0,Female,British,Hotel,7000,Car,3500
+884,"Rome, Italy",2020-04-26,2020-05-20,10.0,Matthew Warren,28.0,Male,Italian,Hostel,4000,Flight,2000
+885,"Bangkok, Thailand",2020-06-22,2020-06-20,7.0,Anna Price,30.0,Female,Vietnamese,Hotel,5000,Plane,2500
+886,"Barcelona, Spain",2021-12-26,2022-01-22,14.0,Randall Erickson,32.0,Male,Spanish,Airbnb,6000,Car,3000
+887,"Dubai, UAE",2020-01-29,2020-02-20,4.0,Miranda Mora,35.0,Female,Emirati,Hotel,7000,Train,3500
+888,"Berlin, Germany",2021-10-18,2021-10-21,12.0,Leonard Hodges,28.0,Male,German,Hostel,4000,Flight,2000
+889,"Lisbon, Portugal",2020-11-28,2020-12-20,9.0,Matthew Tanner,30.0,Male,Portuguese,Hotel,5000,Car,2500
+890,"Moscow, Russia",2020-04-27,2020-05-20,12.0,Erika Williams,32.0,Female,Russian,Airbnb,6000,Bus,3000
+891,"Seoul, South Korea",2023-01-27,2023-02-23,9.0,Brandon Humphrey,35.0,Male,Korean,Hotel,7000,Train,3500
+892,"Buenos Aires, Argentina",2024-10-20,2024-10-24,8.0,Monica Obrien,28.0,Female,Argentinian,Hostel,4000,Plane,2000
+893,"Cape Town, South Africa",2021-06-14,2021-06-21,7.0,Henry Boone,30.0,Male,South African,Hotel,5000,Train,2500
+894,"Mexico City, Mexico",2020-12-17,2020-12-20,13.0,Leslie Cervantes,32.0,Female,Mexican,Airbnb,6000,Train,3000
+895,"Istanbul, Turkey",2020-06-10,2020-06-20,4.0,James Whitaker,30.0,Male,Turkish,Hotel,7000,Plane,3500
+896,"Vienna, Austria",2021-02-15,2021-02-21,9.0,Barbara Jefferson,35.0,Female,Austrian,Hostel,4000,Plane,2000
+897,"Singapore, Singapore",2022-11-07,2022-11-22,10.0,Brian Mullen,28.0,Male,Singaporean,Hotel,5000,Flight,2500
+898,"Zurich, Switzerland",2024-06-11,2024-06-24,12.0,Julie Horton,30.0,Female,Swiss,Airbnb,6000,Car,3000
+899,"Sydney, Australia",2020-09-10,2020-09-20,14.0,Katherine Collins,35.0,Female,Australian,Hotel,7000,Bus,3500
+900,"Tokyo, Japan",2024-02-13,2024-02-24,10.0,Paul Morgan,28.0,Male,Japanese,Hostel,4000,Subway,2000
+901,"Paris, France",2020-07-09,2020-07-20,8.0,Michele Powell,30.0,Female,French,Hotel,5000,Flight,2500
+902,"New York City, USA",2021-11-09,2021-11-21,10.0,Jeffrey Nelson,32.0,Male,American,Airbnb,6000,Bus,3000
+903,"London, UK",2024-07-09,2024-07-24,11.0,Danielle Clayton,35.0,Female,British,Hotel,7000,Train,3500
+904,"Rome, Italy",2023-01-17,2023-01-23,7.0,Kristopher Brown,28.0,Male,Italian,Hostel,4000,Flight,2000
+905,"Bangkok, Thailand",2022-05-01,2022-05-22,7.0,Janice Murphy,30.0,Female,Vietnamese,Hotel,5000,Flight,2500
+906,"Barcelona, Spain",2024-05-24,2024-05-24,7.0,Thomas Koch,32.0,Male,Spanish,Airbnb,6000,Flight,3000
+907,"Dubai, UAE",2021-05-13,2021-05-21,4.0,Erica Mueller,35.0,Female,Emirati,Hotel,7000,Train,3500
+908,"Berlin, Germany",2023-02-04,2023-02-23,8.0,Kevin Hoover,28.0,Male,German,Hostel,4000,Plane,2000
+909,"Lisbon, Portugal",2024-09-04,2024-09-24,10.0,Michael Wright,30.0,Male,Portuguese,Hotel,5000,Subway,2500
+910,"Moscow, Russia",2023-11-04,2023-11-23,9.0,Ana Garcia,32.0,Female,Russian,Airbnb,6000,Subway,3000
+911,"Seoul, South Korea",2024-02-18,2024-03-24,14.0,Andrew Howard,35.0,Male,Korean,Hotel,7000,Subway,3500
+912,"Buenos Aires, Argentina",2022-08-25,2022-09-22,12.0,Christina Paul,28.0,Female,Argentinian,Hostel,4000,Subway,2000
+913,"Cape Town, South Africa",2022-10-04,2022-10-22,7.0,Daniel Silva,30.0,Male,South African,Hotel,5000,Bus,2500
+914,"Mexico City, Mexico",2020-06-14,2020-06-20,13.0,Shelby Herrera,32.0,Female,Mexican,Airbnb,6000,Plane,3000
+915,"Istanbul, Turkey",2020-11-29,2020-12-20,6.0,Thomas Smith,30.0,Male,Turkish,Hotel,7000,Subway,3500
+916,"Vienna, Austria",2022-11-18,2022-11-22,11.0,Alexis Anderson,35.0,Female,Austrian,Hostel,4000,Bus,2000
+917,"Singapore, Singapore",2023-11-27,2023-12-23,6.0,Jeremiah Berry,28.0,Male,Singaporean,Hotel,5000,Bus,2500
+918,"Zurich, Switzerland",2022-08-27,2022-09-22,7.0,Karen Hooper,30.0,Female,Swiss,Airbnb,6000,Flight,3000
+919,"Sydney, Australia",2022-06-25,2022-07-22,6.0,Doris Logan,35.0,Female,Australian,Hotel,7000,Train,3500
+920,"Tokyo, Japan",2021-10-07,2021-10-21,8.0,Michael Dawson,28.0,Male,Japanese,Hostel,4000,Flight,2000
+921,"Paris, France",2020-05-24,2020-05-20,4.0,Patricia Santiago,30.0,Female,French,Hotel,5000,Subway,2500
+922,"New York City, USA",2020-08-09,2020-08-20,11.0,Danny Davis,32.0,Male,American,Airbnb,6000,Flight,3000
+923,"London, UK",2022-04-29,2022-05-22,6.0,Valerie Booth,35.0,Female,British,Hotel,7000,Plane,3500
+924,"Rome, Italy",2023-12-16,2023-12-23,9.0,Charles Bush,28.0,Male,Italian,Hostel,4000,Subway,2000
+925,"Bangkok, Thailand",2023-09-08,2023-09-23,5.0,Pamela Brown,30.0,Female,Vietnamese,Hotel,5000,Flight,2500
+926,"Barcelona, Spain",2021-03-20,2021-03-21,11.0,Tyrone Hunt,32.0,Male,Spanish,Airbnb,6000,Subway,3000
+927,"Dubai, UAE",2021-09-12,2021-09-21,4.0,Ashley Floyd,35.0,Female,Emirati,Hotel,7000,Train,3500
+928,"Berlin, Germany",2023-08-04,2023-08-23,13.0,Jeffrey Mcgee,28.0,Male,German,Hostel,4000,Train,2000
+929,"Lisbon, Portugal",2023-07-17,2023-07-23,13.0,Thomas Nelson,30.0,Male,Portuguese,Hotel,5000,Train,2500
+930,"Moscow, Russia",2024-01-04,2024-01-24,3.0,Patricia Stewart,32.0,Female,Russian,Airbnb,6000,Car,3000
+931,"Seoul, South Korea",2022-11-29,2022-12-22,10.0,Michael Mitchell,35.0,Male,Korean,Hotel,7000,Bus,3500
+932,"Buenos Aires, Argentina",2022-10-15,2022-10-22,12.0,Cheyenne Hanson,28.0,Female,Argentinian,Hostel,4000,Flight,2000
+933,"Cape Town, South Africa",2023-12-27,2024-01-24,8.0,Zachary Chapman,30.0,Male,South African,Hotel,5000,Car,2500
+934,"Mexico City, Mexico",2023-02-04,2023-02-23,10.0,Karen Johnson,32.0,Female,Mexican,Airbnb,6000,Car,3000
+935,"Istanbul, Turkey",2023-06-29,2023-07-23,7.0,David Moore,30.0,Male,Turkish,Hotel,7000,Flight,3500
+936,"Vienna, Austria",2020-08-07,2020-08-20,11.0,Kaitlyn Silva,35.0,Female,Austrian,Hostel,4000,Train,2000
+937,"Singapore, Singapore",2023-10-03,2023-10-23,5.0,Mark Meza,28.0,Male,Singaporean,Hotel,5000,Flight,2500
+938,"Zurich, Switzerland",2024-05-30,2024-06-24,6.0,Ashley Duarte,30.0,Female,Swiss,Airbnb,6000,Car,3000
+939,"Sydney, Australia",2024-05-03,2024-05-24,8.0,Julie Miller,35.0,Female,Australian,Hotel,7000,Flight,3500
+940,"Tokyo, Japan",2021-01-24,2021-02-21,12.0,Henry Thompson,28.0,Male,Japanese,Hostel,4000,Subway,2000
+941,"Paris, France",2022-11-08,2022-11-22,14.0,Connie Christensen,30.0,Female,French,Hotel,5000,Subway,2500
+942,"New York City, USA",2022-06-05,2022-06-22,14.0,Daniel Rivers,32.0,Male,American,Airbnb,6000,Bus,3000
+943,"London, UK",2020-04-25,2020-05-20,11.0,Tammie Wheeler,35.0,Female,British,Hotel,7000,Plane,3500
+944,"Rome, Italy",2021-04-15,2021-04-21,3.0,Samuel Burns,28.0,Male,Italian,Hostel,4000,Subway,2000
+945,"Bangkok, Thailand",2023-09-03,2023-09-23,11.0,Emily Lopez,30.0,Female,Vietnamese,Hotel,5000,Train,2500
+946,"Barcelona, Spain",2022-06-13,2022-06-22,7.0,Austin Gonzalez,32.0,Male,Spanish,Airbnb,6000,Flight,3000
+947,"Dubai, UAE",2020-09-08,2020-09-20,10.0,April Johnston,35.0,Female,Emirati,Hotel,7000,Flight,3500
+948,"Berlin, Germany",2020-07-10,2020-07-20,11.0,Timothy Lee,28.0,Male,German,Hostel,4000,Subway,2000
+949,"Lisbon, Portugal",2024-03-13,2024-03-24,9.0,John Pierce,30.0,Male,Portuguese,Hotel,5000,Plane,2500
+950,"Moscow, Russia",2021-12-23,2022-01-22,12.0,Stephanie Zhang,32.0,Female,Russian,Airbnb,6000,Bus,3000
+951,"Seoul, South Korea",2021-06-04,2021-06-21,7.0,Alfred Porter,35.0,Male,Korean,Hotel,7000,Bus,3500
+952,"Buenos Aires, Argentina",2021-09-01,2021-09-21,10.0,Diana Williams,28.0,Female,Argentinian,Hostel,4000,Train,2000
+953,"Cape Town, South Africa",2023-08-18,2023-08-23,9.0,Barry Burton,30.0,Male,South African,Hotel,5000,Car,2500
+954,"Mexico City, Mexico",2020-10-13,2020-10-20,3.0,Jill Spears,32.0,Female,Mexican,Airbnb,6000,Bus,3000
+955,"Istanbul, Turkey",2022-02-27,2022-03-22,12.0,Eric Rubio,30.0,Male,Turkish,Hotel,7000,Plane,3500
+956,"Vienna, Austria",2020-11-05,2020-11-20,11.0,Denise Williamson,35.0,Female,Austrian,Hostel,4000,Plane,2000
+957,"Singapore, Singapore",2020-02-07,2020-02-20,8.0,Terry Gomez,28.0,Male,Singaporean,Hotel,5000,Subway,2500
+958,"Zurich, Switzerland",2020-07-12,2020-07-20,9.0,Joanne Jimenez,30.0,Female,Swiss,Airbnb,6000,Car,3000
+959,"Sydney, Australia",2020-02-06,2020-02-20,12.0,Kelly Benjamin,35.0,Female,Australian,Hotel,7000,Train,3500
+960,"Tokyo, Japan",2023-12-29,2024-01-24,12.0,Robert Baker,28.0,Male,Japanese,Hostel,4000,Flight,2000
+961,"Paris, France",2024-05-19,2024-05-24,12.0,Carolyn Stewart,30.0,Female,French,Hotel,5000,Subway,2500
+962,"New York City, USA",2021-12-04,2021-12-21,10.0,Joseph Mcclain,32.0,Male,American,Airbnb,6000,Car,3000
+963,"London, UK",2024-09-03,2024-09-24,11.0,Dawn Jones,35.0,Female,British,Hotel,7000,Subway,3500
+964,"Rome, Italy",2021-04-04,2021-04-21,7.0,Philip Wilcox,28.0,Male,Italian,Hostel,4000,Train,2000
+965,"Bangkok, Thailand",2024-10-20,2024-10-24,10.0,Lisa Jenkins,30.0,Female,Vietnamese,Hotel,5000,Train,2500
+966,"Barcelona, Spain",2021-02-23,2021-03-21,8.0,Andrew Hill,32.0,Male,Spanish,Airbnb,6000,Train,3000
+967,"Dubai, UAE",2021-05-31,2021-06-21,3.0,Dominique Melendez,35.0,Female,Emirati,Hotel,7000,Flight,3500
+968,"Berlin, Germany",2023-05-18,2023-05-23,8.0,Kenneth Wheeler,28.0,Male,German,Hostel,4000,Subway,2000
+969,"Lisbon, Portugal",2023-02-17,2023-02-23,6.0,Brandon Best,30.0,Male,Portuguese,Hotel,5000,Plane,2500
+970,"Moscow, Russia",2024-08-09,2024-08-24,4.0,Natalie Rivera,32.0,Female,Russian,Airbnb,6000,Bus,3000
+971,"Seoul, South Korea",2023-10-11,2023-10-23,3.0,John Roberts,35.0,Male,Korean,Hotel,7000,Bus,3500
+972,"Buenos Aires, Argentina",2022-11-21,2022-11-22,6.0,Suzanne Cooper,28.0,Female,Argentinian,Hostel,4000,Train,2000
+973,"Cape Town, South Africa",2024-10-19,2024-10-24,9.0,Timothy Cook,30.0,Male,South African,Hotel,5000,Car,2500
+974,"Mexico City, Mexico",2022-11-28,2022-12-22,7.0,Jennifer Hooper,32.0,Female,Mexican,Airbnb,6000,Bus,3000
+975,"Istanbul, Turkey",2023-06-01,2023-06-23,8.0,Corey Lopez,30.0,Male,Turkish,Hotel,7000,Plane,3500
+976,"Vienna, Austria",2022-02-18,2022-02-22,3.0,Valerie Kline,35.0,Female,Austrian,Hostel,4000,Plane,2000
+977,"Singapore, Singapore",2024-04-26,2024-05-24,9.0,Henry Patterson,28.0,Male,Singaporean,Hotel,5000,Subway,2500
+978,"Zurich, Switzerland",2021-10-10,2021-10-21,8.0,Robin Butler,30.0,Female,Swiss,Airbnb,6000,Car,3000
+979,"Sydney, Australia",2022-12-09,2022-12-22,10.0,Rebecca Chang,35.0,Female,Australian,Hotel,7000,Train,3500
+980,"Tokyo, Japan",2023-12-24,2024-01-24,10.0,Thomas Jenkins,28.0,Male,Japanese,Hostel,4000,Flight,2000
+981,"Paris, France",2022-09-08,2022-09-22,10.0,Vanessa Monroe,30.0,Female,French,Hotel,5000,Subway,2500
+982,"New York City, USA",2023-01-19,2023-01-23,4.0,Erik Thomas,32.0,Male,American,Airbnb,6000,Car,3000
+983,"London, UK",2020-04-11,2020-04-20,5.0,Misty Kennedy,35.0,Female,British,Hotel,7000,Subway,3500
+984,"Rome, Italy",2021-09-14,2021-09-21,4.0,Eric Beard,28.0,Male,Italian,Hostel,4000,Train,2000
+985,"Bangkok, Thailand",2022-10-06,2022-10-22,6.0,Marcia Mcfarland,30.0,Female,Vietnamese,Hotel,5000,Train,2500
+986,"Barcelona, Spain",2023-03-05,2023-03-23,3.0,Randy Phillips,32.0,Male,Spanish,Airbnb,6000,Train,3000
+987,"Dubai, UAE",2020-04-14,2020-04-20,8.0,Brittany Wagner,35.0,Female,Emirati,Hotel,7000,Flight,3500
+988,"Berlin, Germany",2021-09-02,2021-09-21,7.0,David Morgan,28.0,Male,German,Hostel,4000,Subway,2000
+989,"Lisbon, Portugal",2023-07-06,2023-07-23,7.0,Kyle Wood,30.0,Male,Portuguese,Hotel,5000,Plane,2500
+990,"Moscow, Russia",2020-08-06,2020-08-20,10.0,Michelle Stout,32.0,Female,Russian,Airbnb,6000,Bus,3000
+991,"Seoul, South Korea",2024-03-29,2024-04-24,5.0,Nathan Brooks,35.0,Male,Korean,Hotel,7000,Bus,3500
+992,"Buenos Aires, Argentina",2024-10-05,2024-10-24,5.0,Morgan Reed,28.0,Female,Argentinian,Hostel,4000,Train,2000
+993,"Cape Town, South Africa",2023-03-13,2023-03-23,10.0,Richard Davis,30.0,Male,South African,Hotel,5000,Car,2500
+994,"Mexico City, Mexico",2023-04-06,2023-04-23,10.0,Krista Cook,32.0,Female,Mexican,Airbnb,6000,Bus,3000
+995,"Istanbul, Turkey",2022-04-11,2022-04-22,9.0,Robert Arnold,30.0,Male,Turkish,Hotel,7000,Plane,3500
+996,"Vienna, Austria",2023-08-09,2023-08-23,9.0,Jessica Anderson,35.0,Female,Austrian,Hostel,4000,Plane,2000
+997,"Singapore, Singapore",2021-03-15,2021-03-21,4.0,Steven Peterson,28.0,Male,Singaporean,Hotel,5000,Subway,2500
+998,"Zurich, Switzerland",2024-08-23,2024-08-24,6.0,Marie Harris,30.0,Female,Swiss,Airbnb,6000,Car,3000
+999,"Sydney, Australia",2020-09-03,2020-09-20,3.0,Brenda Webb,35.0,Female,Australian,Hotel,7000,Train,3500
+1000,"Tokyo, Japan",2020-02-17,2020-02-20,8.0,Brent Gonzalez,28.0,Male,Japanese,Hostel,4000,Flight,2000
+1001,"Paris, France",2020-12-17,2020-12-20,8.0,Rhonda Davies,30.0,Female,French,Hotel,5000,Subway,2500
+1002,"New York City, USA",2023-12-26,2024-01-24,6.0,Adam Stevenson,32.0,Male,American,Airbnb,6000,Car,3000
+1003,"London, UK",2023-06-06,2023-06-23,9.0,Angela Wilkinson,35.0,Female,British,Hotel,7000,Subway,3500
+1004,"Rome, Italy",2021-08-12,2021-08-21,9.0,Eric Jenkins,28.0,Male,Italian,Hostel,4000,Train,2000
+1005,"Bangkok, Thailand",2024-02-11,2024-02-24,10.0,Amanda Ritter,30.0,Female,Vietnamese,Hotel,5000,Train,2500
+1006,"Barcelona, Spain",2024-03-29,2024-04-24,10.0,James Church,32.0,Male,Spanish,Airbnb,6000,Train,3000
+1007,"Dubai, UAE",2023-11-30,2023-12-23,6.0,Courtney Jennings,35.0,Female,Emirati,Hotel,7000,Flight,3500
+1008,"Berlin, Germany",2021-07-21,2021-07-21,5.0,Gregory Ayala,28.0,Male,German,Hostel,4000,Subway,2000
+1009,"Lisbon, Portugal",2021-09-21,2021-09-21,5.0,Tyler Mcdonald,30.0,Male,Portuguese,Hotel,5000,Plane,2500
+1010,"Moscow, Russia",2020-05-18,2020-05-20,6.0,Christine Zuniga,32.0,Female,Russian,Airbnb,6000,Bus,3000
+1011,"Seoul, South Korea",2020-01-14,2020-01-20,10.0,Richard Wolfe,35.0,Male,Korean,Hotel,7000,Bus,3500
+1012,"Buenos Aires, Argentina",2020-11-18,2020-11-20,7.0,Teresa Jones,28.0,Female,Argentinian,Hostel,4000,Train,2000
+1013,"Cape Town, South Africa",2021-08-06,2021-08-21,6.0,Anthony Gregory,30.0,Male,South African,Hotel,5000,Car,2500
+1014,"Mexico City, Mexico",2024-10-17,2024-10-24,3.0,Kathleen Thompson,32.0,Female,Mexican,Airbnb,6000,Bus,3000
+1015,"Istanbul, Turkey",2023-07-19,2023-07-23,8.0,Brad Ramirez,30.0,Male,Turkish,Hotel,7000,Plane,3500
+1016,"Vienna, Austria",2021-02-10,2021-02-21,5.0,Maureen Randall,35.0,Female,Austrian,Hostel,4000,Plane,2000
+1017,"Singapore, Singapore",2020-08-24,2020-08-20,5.0,Jared Bailey,28.0,Male,Singaporean,Hotel,5000,Subway,2500
+1018,"Zurich, Switzerland",2020-05-28,2020-06-20,7.0,Angela Delacruz,30.0,Female,Swiss,Airbnb,6000,Car,3000
+1019,"Sydney, Australia",2024-02-25,2024-03-24,9.0,Karla Baker,35.0,Female,Australian,Hotel,7000,Train,3500
+1020,"Tokyo, Japan",2022-08-04,2022-08-22,7.0,Dale Rodriguez,28.0,Male,Japanese,Hostel,4000,Flight,2000
+1021,"Paris, France",2021-12-11,2021-12-21,7.0,Holly Roberts,30.0,Female,French,Hotel,5000,Subway,2500
+1022,"New York City, USA",2021-12-11,2021-12-21,8.0,Stephen Henry,32.0,Male,American,Airbnb,6000,Car,3000
+1023,"London, UK",2021-02-03,2021-02-21,7.0,Cassidy Sampson,35.0,Female,British,Hotel,7000,Subway,3500
+1024,"Rome, Italy",2024-07-28,2024-07-24,3.0,Robert Diaz,28.0,Male,Italian,Hostel,4000,Train,2000
+1025,"Bangkok, Thailand",2021-03-30,2021-04-21,9.0,Patricia Bridges,30.0,Female,Vietnamese,Hotel,5000,Train,2500
+1026,"Barcelona, Spain",2020-09-20,2020-09-20,8.0,Brett Padilla,32.0,Male,Spanish,Airbnb,6000,Train,3000
+1027,"Dubai, UAE",2024-06-13,2024-06-24,4.0,Allison Thomas,35.0,Female,Emirati,Hotel,7000,Flight,3500
+1028,"Berlin, Germany",2022-07-18,2022-07-22,6.0,Brian Diaz,28.0,Male,German,Hostel,4000,Subway,2000
+1029,"Lisbon, Portugal",2024-06-09,2024-06-24,7.0,Shawn Thompson,30.0,Male,Portuguese,Hotel,5000,Plane,2500
+1030,"Moscow, Russia",2023-08-13,2023-08-23,7.0,Sarah Medina,32.0,Female,Russian,Airbnb,6000,Bus,3000
+1031,"Seoul, South Korea",2021-12-08,2021-12-21,3.0,Thomas Collins,35.0,Male,Korean,Hotel,7000,Bus,3500
+1032,"Buenos Aires, Argentina",2023-12-08,2023-12-23,8.0,Dana Jones,28.0,Female,Argentinian,Hostel,4000,Train,2000
+1033,"Cape Town, South Africa",2020-04-02,2020-04-20,8.0,Malik Watson,30.0,Male,South African,Hotel,5000,Car,2500
+1034,"Mexico City, Mexico",2020-12-31,2021-01-21,5.0,Judith Hall,32.0,Female,Mexican,Airbnb,6000,Bus,3000
+1035,"Istanbul, Turkey",2020-02-17,2020-02-20,9.0,Terry Anderson,30.0,Male,Turkish,Hotel,7000,Plane,3500
+1036,"Vienna, Austria",2022-04-15,2022-04-22,3.0,Barbara Hayden,35.0,Female,Austrian,Hostel,4000,Plane,2000
+1037,"Singapore, Singapore",2021-09-18,2021-09-21,5.0,Travis Gonzales,28.0,Male,Singaporean,Hotel,5000,Subway,2500
+1038,"Zurich, Switzerland",2023-09-14,2023-09-23,9.0,Michelle Nelson,30.0,Female,Swiss,Airbnb,6000,Car,3000
+1039,"Sydney, Australia",2021-02-03,2021-02-21,6.0,Bonnie Conrad,35.0,Female,Australian,Hotel,7000,Train,3500
+1040,"Tokyo, Japan",2024-08-22,2024-08-24,9.0,Charles Smith,28.0,Male,Japanese,Hostel,4000,Flight,2000
+1041,"Paris, France",2021-11-27,2021-12-21,10.0,Michele Reynolds,30.0,Female,French,Hotel,5000,Subway,2500
+1042,"New York City, USA",2024-07-20,2024-07-24,6.0,Kyle Fitzgerald,32.0,Male,American,Airbnb,6000,Car,3000
+1043,"London, UK",2023-08-21,2023-08-23,9.0,Tina Howard,35.0,Female,British,Hotel,7000,Subway,3500
+1044,"Rome, Italy",2023-09-24,2023-10-23,10.0,Jose Phillips,28.0,Male,Italian,Hostel,4000,Train,2000
+1045,"Bangkok, Thailand",2024-03-16,2024-03-24,3.0,Holly Garcia,30.0,Female,Vietnamese,Hotel,5000,Train,2500
+1046,"Barcelona, Spain",2022-09-17,2022-09-22,7.0,Edward Anderson,32.0,Male,Spanish,Airbnb,6000,Train,3000
+1047,"Dubai, UAE",2024-03-20,2024-03-24,9.0,Whitney Young,35.0,Female,Emirati,Hotel,7000,Flight,3500
+1048,"Berlin, Germany",2021-03-19,2021-03-21,3.0,Shawn Gilmore,28.0,Male,German,Hostel,4000,Subway,2000
+1049,"Lisbon, Portugal",2020-06-24,2020-06-20,6.0,James Phillips,30.0,Male,Portuguese,Hotel,5000,Plane,2500
+1050,"Moscow, Russia",2023-11-30,2023-12-23,6.0,Elizabeth Rodriguez,32.0,Female,Russian,Airbnb,6000,Bus,3000
+1051,"Seoul, South Korea",2022-09-14,2022-09-22,4.0,Justin Parker,35.0,Male,Korean,Hotel,7000,Bus,3500
+1052,"Buenos Aires, Argentina",2022-01-21,2022-01-22,8.0,Sabrina Charles,28.0,Female,Argentinian,Hostel,4000,Train,2000
+1053,"Cape Town, South Africa",2023-12-01,2023-12-23,5.0,Christopher Cisneros,30.0,Male,South African,Hotel,5000,Car,2500
+1054,"Mexico City, Mexico",2023-11-08,2023-11-23,9.0,Rebecca May,32.0,Female,Mexican,Airbnb,6000,Bus,3000
+1055,"Istanbul, Turkey",2023-05-29,2023-06-23,8.0,David Brooks,30.0,Male,Turkish,Hotel,7000,Plane,3500
+1056,"Vienna, Austria",2022-12-18,2022-12-22,6.0,Christine Mason,35.0,Female,Austrian,Hostel,4000,Plane,2000
+1057,"Singapore, Singapore",2020-12-24,2021-01-21,8.0,Brian Cunningham,28.0,Male,Singaporean,Hotel,5000,Subway,2500
+1058,"Zurich, Switzerland",2021-02-18,2021-02-21,9.0,Amanda Hernandez,35.0,Female,Emirati,Hotel,7000,Flight,3500
+1059,"Berlin, Germany",2020-12-26,2020-12-20,3.0,Patrick King,28.0,Male,German,Hostel,4000,Subway,2000
+1060,"Lisbon, Portugal",2024-02-18,2024-02-24,10.0,Steven Moore,30.0,Male,Portuguese,Hotel,5000,Plane,2500
+1061,"Moscow, Russia",2023-01-08,2023-01-23,4.0,April Hamilton,32.0,Female,Russian,Airbnb,6000,Bus,3000
+1062,"Seoul, South Korea",2022-11-22,2022-11-22,7.0,Alan Hunter,35.0,Male,Korean,Hotel,7000,Bus,3500
+1063,"Buenos Aires, Argentina",2022-01-06,2022-01-22,8.0,Debra Miller,28.0,Female,Argentinian,Hostel,4000,Train,2000
+1064,"Cape Town, South Africa",2024-04-24,2024-05-24,7.0,Ronnie Carter,30.0,Male,South African,Hotel,5000,Car,2500
+1065,"Mexico City, Mexico",2020-06-20,2020-06-20,3.0,Ashley Rodriguez,32.0,Female,Mexican,Airbnb,6000,Bus,3000
+1066,"Istanbul, Turkey",2021-06-09,2021-06-21,7.0,William Hobbs,30.0,Male,Turkish,Hotel,7000,Plane,3500
+1067,"Vienna, Austria",2021-06-11,2021-06-21,3.0,Autumn Harrington,35.0,Female,Austrian,Hostel,4000,Plane,2000
+1068,"Singapore, Singapore",2024-10-29,2024-11-24,6.0,Isaac Chavez,28.0,Male,Singaporean,Hotel,5000,Subway,2500
+1069,"Zurich, Switzerland",2020-11-10,2020-11-20,6.0,Jennifer Sandoval,30.0,Female,Swiss,Airbnb,6000,Car,3000
+1070,"Sydney, Australia",2020-07-09,2020-07-20,4.0,Cheryl Rice,35.0,Female,Australian,Hotel,7000,Train,3500
+1071,"Tokyo, Japan",2023-04-16,2023-04-23,6.0,Jonathan Moore,28.0,Male,Japanese,Hostel,4000,Flight,2000
+1072,"Paris, France",2023-11-30,2023-12-23,10.0,Sarah Rodriguez,30.0,Female,French,Hotel,5000,Subway,2500
+1073,"New York City, USA",2024-08-02,2024-08-24,8.0,Cory Stokes,32.0,Male,American,Airbnb,6000,Car,3000
+1074,"London, UK",2024-06-07,2024-06-24,3.0,Kimberly Saunders,35.0,Female,British,Hotel,7000,Subway,3500
+1075,"Rome, Italy",2021-12-06,2021-12-21,4.0,William Green,28.0,Male,Italian,Hostel,4000,Train,2000
+1076,"Bangkok, Thailand",2020-01-03,2020-01-20,7.0,Kelly Guzman,30.0,Female,Vietnamese,Hotel,5000,Train,2500
+1077,"Barcelona, Spain",2020-07-02,2020-07-20,5.0,Christian Owens,32.0,Male,Spanish,Airbnb,6000,Train,3000
+1078,"Dubai, UAE",2021-06-26,2021-07-21,6.0,Stephanie Armstrong,35.0,Female,Emirati,Hotel,7000,Flight,3500
+1079,"Berlin, Germany",2023-02-18,2023-02-23,8.0,Donald Fields,28.0,Male,German,Hostel,4000,Subway,2000
+1080,"Lisbon, Portugal",2023-04-04,2023-04-23,4.0,David White,30.0,Male,Portuguese,Hotel,5000,Plane,2500
+1081,"Moscow, Russia",2023-12-03,2023-12-23,6.0,Monica Norman,32.0,Female,Russian,Airbnb,6000,Bus,3000
+1082,"Seoul, South Korea",2020-06-17,2020-06-20,6.0,Drew Harvey,35.0,Male,Korean,Hotel,7000,Bus,3500
+1083,"Buenos Aires, Argentina",2024-02-13,2024-02-24,4.0,Brooke Rodriguez,28.0,Female,Argentinian,Hostel,4000,Train,2000
+1084,"Cape Town, South Africa",2022-03-11,2022-03-22,8.0,David Johnson,30.0,Male,South African,Hotel,5000,Car,2500
+1085,"Mexico City, Mexico",2024-05-23,2024-05-24,7.0,Carla Donovan,32.0,Female,Mexican,Airbnb,6000,Bus,3000
+1086,"Istanbul, Turkey",2024-05-22,2024-05-24,6.0,Corey Jimenez,30.0,Male,Turkish,Hotel,7000,Plane,3500
+1087,"Vienna, Austria",2021-09-22,2021-09-21,7.0,Lisa Jones,35.0,Female,Austrian,Hostel,4000,Plane,2000
+1088,"Singapore, Singapore",2022-07-10,2022-07-22,10.0,James Carroll,28.0,Male,Singaporean,Hotel,5000,Subway,2500
+1089,"Zurich, Switzerland",2024-04-19,2024-04-24,3.0,Erin Rodriguez,30.0,Female,Swiss,Airbnb,6000,Car,3000
+1090,"Sydney, Australia",2021-07-09,2021-07-21,3.0,Brandi Roberson,35.0,Female,Australian,Hotel,7000,Train,3500
+1091,"Tokyo, Japan",2023-04-09,2023-04-23,9.0,Jeffrey Hawkins,28.0,Male,Japanese,Hostel,4000,Flight,2000
+1092,"Paris, France",2021-03-02,2021-03-21,10.0,Amanda Nolan,30.0,Female,French,Hotel,5000,Subway,2500
+1093,"New York City, USA",2023-05-17,2023-05-23,8.0,Dustin Escobar,32.0,Male,American,Airbnb,6000,Car,3000
+1094,"London, UK",2020-07-11,2020-07-20,4.0,Mackenzie Gutierrez,35.0,Female,British,Hotel,7000,Subway,3500
+1095,"Rome, Italy",2023-02-05,2023-02-23,9.0,Manuel Watson,28.0,Male,Italian,Hostel,4000,Train,2000
+1096,"Bangkok, Thailand",2024-08-23,2024-09-24,10.0,Breanna Richard,30.0,Female,Vietnamese,Hotel,5000,Train,2500
+1097,"Barcelona, Spain",2023-08-23,2023-08-23,7.0,David Shah,32.0,Male,Spanish,Airbnb,6000,Train,3000
+1098,"Dubai, UAE",2024-08-28,2024-08-24,3.0,Lisa Fisher,35.0,Female,Emirati,Hotel,7000,Flight,3500
+1099,"Berlin, Germany",2021-07-24,2021-07-21,5.0,Jeffrey Gibson,28.0,Male,German,Hostel,4000,Subway,2000
+1100,"Lisbon, Portugal",2022-05-11,2022-05-22,3.0,Brandon Rivera,30.0,Male,Portuguese,Hotel,5000,Plane,2500
+1101,"Moscow, Russia",2023-03-09,2023-03-23,8.0,Brittney Johnson,32.0,Female,Russian,Airbnb,6000,Bus,3000
+1102,"Seoul, South Korea",2020-08-05,2020-08-20,5.0,Erik Huerta,35.0,Male,Korean,Hotel,7000,Bus,3500
+1103,"Buenos Aires, Argentina",2024-04-06,2024-04-24,7.0,Marissa Mora,28.0,Female,Argentinian,Hostel,4000,Train,2000
+1104,"Cape Town, South Africa",2023-02-24,2023-02-23,3.0,Jeffrey Murphy,30.0,Male,South African,Hotel,5000,Car,2500
+1105,"Mexico City, Mexico",2020-01-31,2020-02-20,9.0,Jessica Weber,32.0,Female,Mexican,Airbnb,6000,Bus,3000
+1106,"Istanbul, Turkey",2020-02-05,2020-02-20,8.0,Christopher Carr,30.0,Male,Turkish,Hotel,7000,Plane,3500
+1107,"Vienna, Austria",2020-07-18,2020-07-20,7.0,Brooke Lane,35.0,Female,Austrian,Hostel,4000,Plane,2000
+1108,"Singapore, Singapore",2021-05-09,2021-05-21,8.0,John Jones,28.0,Male,Singaporean,Hotel,5000,Subway,2500
+1109,"Zurich, Switzerland",2021-01-15,2021-01-21,9.0,Judy Martin,30.0,Female,Swiss,Airbnb,6000,Car,3000
+1110,"Sydney, Australia",2022-08-15,2022-08-22,8.0,Kara Edwards,35.0,Female,Australian,Hotel,7000,Train,3500
+1111,"Tokyo, Japan",2020-04-13,2020-04-20,10.0,Jerome Patel,28.0,Male,Japanese,Hostel,4000,Flight,2000
+1112,"Paris, France",2022-08-25,2022-09-22,10.0,Hailey Schmidt,30.0,Female,French,Hotel,5000,Subway,2500
+1113,"New York City, USA",2022-05-20,2022-05-22,9.0,Colin Williams,32.0,Male,American,Airbnb,6000,Car,3000
+1114,"London, UK",2022-01-18,2022-01-22,7.0,Paula Davis,35.0,Female,British,Hotel,7000,Subway,3500
+1115,"Rome, Italy",2020-11-11,2020-11-20,5.0,Chad King,28.0,Male,Italian,Hostel,4000,Train,2000
+1116,"Bangkok, Thailand",2022-06-15,2022-06-22,9.0,Sarah Schneider,30.0,Female,Vietnamese,Hotel,5000,Train,2500
+1117,"Barcelona, Spain",2022-10-08,2022-10-22,7.0,Jonathan Hayes,32.0,Male,Spanish,Airbnb,6000,Train,3000
+1118,"Dubai, UAE",2021-03-05,2021-03-21,9.0,Stephanie Henderson,35.0,Female,Emirati,Hotel,7000,Flight,3500
+1119,"Berlin, Germany",2021-04-12,2021-04-21,10.0,Michael Howard,28.0,Male,German,Hostel,4000,Subway,2000
+1120,"Lisbon, Portugal",2024-09-26,2024-10-24,7.0,Kyle Moore,30.0,Male,Portuguese,Hotel,5000,Plane,2500
+1121,"Moscow, Russia",2020-12-20,2020-12-20,10.0,Krista Stewart,32.0,Female,Russian,Airbnb,6000,Bus,3000
+1122,"Seoul, South Korea",2020-01-01,2020-01-20,8.0,John Robinson,35.0,Male,Korean,Hotel,7000,Bus,3500
+1123,"Buenos Aires, Argentina",2022-03-06,2022-03-22,5.0,Stacy Reynolds,28.0,Female,Argentinian,Hostel,4000,Train,2000
+1124,"Cape Town, South Africa",2020-09-09,2020-09-20,7.0,James Reed,30.0,Male,South African,Hotel,5000,Car,2500
+1125,"Mexico City, Mexico",2022-04-18,2022-04-22,3.0,Brandi Cortez,32.0,Female,Mexican,Airbnb,6000,Bus,3000
+1126,"Istanbul, Turkey",2021-03-04,2021-03-21,8.0,Richard Howard,30.0,Male,Turkish,Hotel,7000,Plane,3500
+1127,"Vienna, Austria",2024-09-24,2024-09-24,6.0,Anita Bush,35.0,Female,Austrian,Hostel,4000,Plane,2000
+1128,"Singapore, Singapore",2021-02-16,2021-02-21,6.0,Mark Prince,28.0,Male,Singaporean,Hotel,5000,Subway,2500
+1129,"Zurich, Switzerland",2022-10-31,2022-11-22,3.0,Danielle Jenkins,30.0,Female,Swiss,Airbnb,6000,Car,3000
+1130,"Sydney, Australia",2022-11-21,2022-11-22,3.0,Natalie Williams,35.0,Female,Australian,Hotel,7000,Train,3500
+1131,"Tokyo, Japan",2020-12-06,2020-12-20,10.0,Bruce Walker,28.0,Male,Japanese,Hostel,4000,Flight,2000
+1132,"Paris, France",2022-04-07,2022-04-22,5.0,Sarah Duncan,30.0,Female,French,Hotel,5000,Subway,2500
+1133,"New York City, USA",2024-04-19,2024-04-24,9.0,Paul Patterson,32.0,Male,American,Airbnb,6000,Car,3000
+1134,"London, UK",2020-03-20,2020-03-20,3.0,Shannon Perez,35.0,Female,British,Hotel,7000,Subway,3500
+1135,"Rome, Italy",2021-09-03,2021-09-21,4.0,Kyle Warren,28.0,Male,Italian,Hostel,4000,Train,2000
+1136,"Bangkok, Thailand",2022-02-19,2022-02-22,7.0,Gabrielle David,30.0,Female,Vietnamese,Hotel,5000,Train,2500
+1137,"Barcelona, Spain",2022-03-03,2022-03-22,3.0,David Gonzalez,32.0,Male,Spanish,Airbnb,6000,Train,3000
+1138,"Dubai, UAE",2023-12-27,2024-01-24,5.0,Debra Sims,35.0,Female,Emirati,Hotel,7000,Flight,3500
+1139,"Berlin, Germany",2020-11-16,2020-11-20,4.0,Mason Gonzalez,28.0,Male,German,Hostel,4000,Subway,2000
+1140,"Lisbon, Portugal",2020-02-03,2020-02-20,7.0,Gabriel Chaney,30.0,Male,Portuguese,Hotel,5000,Plane,2500
+1141,"Moscow, Russia",2021-02-25,2021-03-21,4.0,Theresa Porter,32.0,Female,Russian,Airbnb,6000,Bus,3000
+1142,"Seoul, South Korea",2021-04-08,2021-04-21,3.0,Corey Burgess,35.0,Male,Korean,Hotel,7000,Bus,3500
+1143,"Buenos Aires, Argentina",2024-01-17,2024-01-24,3.0,Barbara Mitchell,28.0,Female,Argentinian,Hostel,4000,Train,2000
+1144,"Cape Town, South Africa",2021-06-30,2021-07-21,7.0,Thomas Barker,30.0,Male,South African,Hotel,5000,Car,2500
+1145,"Mexico City, Mexico",2022-03-09,2022-03-22,7.0,Diana Banks,32.0,Female,Mexican,Airbnb,6000,Bus,3000
+1146,"Istanbul, Turkey",2021-11-22,2021-11-21,7.0,Jack Rosales,30.0,Male,Turkish,Hotel,7000,Plane,3500
+1147,"Vienna, Austria",2020-03-28,2020-04-20,5.0,Elizabeth Harvey,35.0,Female,Austrian,Hostel,4000,Plane,2000
+1148,"Singapore, Singapore",2023-06-26,2023-07-23,5.0,Nicolas Baker,28.0,Male,Singaporean,Hotel,5000,Subway,2500
